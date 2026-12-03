@@ -20,7 +20,7 @@ jobs:
       - name: Download and verify catalog files
         env:
           ROOT_URL: https://aka.doubaocdn.com/s/YcNqMYua7i
-          CAMLO_URL: https://aka.doubaocdn.com/s/9qseVi9kTR
+          CAMLO_URL: https://aka.doubaocdn.com/s/EURmSMTFI5
         run: |
           set -euxo pipefail
           mkdir -p wallpapers
@@ -28,7 +28,7 @@ jobs:
           curl --http1.1 -L --fail --retry 5 --retry-all-errors --retry-delay 2 --connect-timeout 20 --max-time 300 -o wallpapers/catalog.json "$CAMLO_URL"
           sha256sum -c <<'EOF'
           b15dfab8297a049a29a3bc8fe068e8fa8c026d6a1c6672631c6a912204d25ec5  catalog.json
-          5961ade8dc8bfe9623eda2e2fdfb7574c5967e5c01c7e50c9b44296ba4808c2f  wallpapers/catalog.json
+          267d5ce451a3cd9cd79f5a7dc142ca0ba5ad39c66f74ae0d79cbbe4cc157319e  wallpapers/catalog.json
           EOF
 
       - name: Commit catalog updates
