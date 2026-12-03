@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T14:33:07Z",
+  "generatedAt": "2026-12-03T14:27:16Z",
   "repo": "zylovehh/win97-catalog",
-  "packCount": 192,
+  "packCount": 196,
   "packs": [
     {
       "id": "spider-man",
@@ -5760,6 +5760,126 @@
       "previewPath": "wallpapers/silver-wing-night-preview.mp4",
       "sizeBytes": 32524731,
       "sha256": "6664cbabb6293aa098eb16764d5cb3b52ee943ed84c2b9ddd03487c5a03d2be9",
+      "fps": null,
+      "frameCount": null,
+      "accentHex": null
+    },
+    {
+      "id": "关羽",
+      "posterSeedId": null,
+      "category": "人物",
+      "kind": "single",
+      "titleZh": "吞云吐雾关二爷",
+      "titleEn": "吞云吐雾关二爷",
+      "subtitleZh": "",
+      "subtitleEn": "",
+      "badgeZh": "人物",
+      "badgeEn": "人物",
+      "tagsZh": [
+        "人物"
+      ],
+      "tagsEn": [
+        "人物"
+      ],
+      "transitionPreset": "crossfade",
+      "particlePreset": "none",
+      "supportsClockDepth": false,
+      "hasClockDepthAssets": false,
+      "packagePath": "wallpapers/关羽.tendies",
+      "thumbPath": "wallpapers/关羽-preview-1796072920.mp4",
+      "previewPath": "wallpapers/关羽-preview-1796072920.mp4",
+      "sizeBytes": 11414407,
+      "sha256": "5e92a9249ceb1c2e266022639779800ca0b0e9a1843e238fd42254928f194766",
+      "fps": null,
+      "frameCount": null,
+      "accentHex": null
+    },
+    {
+      "id": "关二爷",
+      "posterSeedId": null,
+      "category": "人物",
+      "kind": "single",
+      "titleZh": "关二爷",
+      "titleEn": "关二爷",
+      "subtitleZh": "",
+      "subtitleEn": "",
+      "badgeZh": "人物",
+      "badgeEn": "人物",
+      "tagsZh": [
+        "人物"
+      ],
+      "tagsEn": [
+        "人物"
+      ],
+      "transitionPreset": "crossfade",
+      "particlePreset": "none",
+      "supportsClockDepth": false,
+      "hasClockDepthAssets": false,
+      "packagePath": "wallpapers/关二爷.tendies",
+      "thumbPath": "wallpapers/关二爷-preview-1795821795.mp4",
+      "previewPath": "wallpapers/关二爷-preview-1795821795.mp4",
+      "sizeBytes": 4875467,
+      "sha256": "7292baeae440e0071df50e2b3868b65c856edbfebb9a1b8902814bde5606c372",
+      "fps": null,
+      "frameCount": null,
+      "accentHex": null
+    },
+    {
+      "id": "wujita",
+      "posterSeedId": null,
+      "category": "动漫",
+      "kind": "single",
+      "titleZh": "悟吉塔，",
+      "titleEn": "悟吉塔，",
+      "subtitleZh": "",
+      "subtitleEn": "",
+      "badgeZh": "动漫",
+      "badgeEn": "动漫",
+      "tagsZh": [
+        "动漫"
+      ],
+      "tagsEn": [
+        "动漫"
+      ],
+      "transitionPreset": "crossfade",
+      "particlePreset": "none",
+      "supportsClockDepth": false,
+      "hasClockDepthAssets": false,
+      "packagePath": "wallpapers/wujita.tendies",
+      "thumbPath": "wallpapers/wujita-preview-1795838130.mp4",
+      "previewPath": "wallpapers/wujita-preview-1795838130.mp4",
+      "sizeBytes": 8448744,
+      "sha256": "61bc0fb7259eff8e2566d068b983a4c10a838e352ef31c7601a69d84857c67a2",
+      "fps": null,
+      "frameCount": null,
+      "accentHex": null
+    },
+    {
+      "id": "枯柳花开-9138",
+      "posterSeedId": null,
+      "category": "风景",
+      "kind": "single",
+      "titleZh": "枯柳花开",
+      "titleEn": "枯柳花开",
+      "subtitleZh": "",
+      "subtitleEn": "",
+      "badgeZh": "风景",
+      "badgeEn": "风景",
+      "tagsZh": [
+        "风景"
+      ],
+      "tagsEn": [
+        "风景"
+      ],
+      "transitionPreset": "crossfade",
+      "particlePreset": "none",
+      "supportsClockDepth": false,
+      "hasClockDepthAssets": false,
+      "packagePath": "wallpapers/枯柳花开-9138.tendies",
+      "thumbPath": "wallpapers/枯柳花开-9138-preview-1796156799.mp4",
+      "previewPath": "wallpapers/枯柳花开-9138-preview-1796156799.mp4",
+      "sizeBytes": 13671720,
+      "sha256": "4ae0aee96010c5ed24a58f42d948701bc66065656c1260eb418d9b1ed2e95b21",
       "fps": null,
       "frameCount": null,
       "accentHex": null
