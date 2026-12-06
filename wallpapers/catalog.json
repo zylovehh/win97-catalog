@@ -1,9 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T14:27:16Z",
+  "generatedAt": "2026-12-06T11:08:05Z",
   "repo": "zylovehh/win97-catalog",
-  "packCount": 196,
+  "packCount": 197,
   "packs": [
+    {
+      "id": "spiderman-morph",
+      "posterSeedId": null,
+      "category": "动漫",
+      "kind": "single",
+      "titleZh": "蜘蛛侠变迈尔斯",
+      "titleEn": "蜘蛛侠变迈尔斯",
+      "subtitleZh": "",
+      "subtitleEn": "",
+      "badgeZh": "动漫",
+      "badgeEn": "动漫",
+      "tagsZh": [
+        "动漫"
+      ],
+      "tagsEn": [
+        "动漫"
+      ],
+      "transitionPreset": "crossfade",
+      "particlePreset": "none",
+      "supportsClockDepth": false,
+      "hasClockDepthAssets": false,
+      "packagePath": "wallpapers/spiderman-morph.tendies",
+      "thumbPath": "wallpapers/spiderman-morph-thumb.jpg",
+      "previewPath": "wallpapers/spiderman-morph-preview.mp4",
+      "sizeBytes": 5099810,
+      "sha256": "",
+      "fps": null,
+      "frameCount": null,
+      "accentHex": null
+    },
     {
       "id": "spider-man",
       "posterSeedId": null,
