@@ -71,7 +71,13 @@ jobs:
           QINIU_BUCKET: ${{ secrets.QINIU_BUCKET }}
         run: ./qshell fput --overwrite "$QINIU_BUCKET" catalog.json catalog.json
 
+      - name: 刷新七牛 CDN 缓存
+        run: echo "http://tpgz89ph6.hd-bkt.clouddn.com/catalog.json" | ./qshell cdnrefresh
+
       - name: 核对桶里目录表版本
         run: |
-          sleep 5
-          curl -s "http://tpgz89ph6.hd-bkt.clouddn.com/catalog.json" | grep -o '"minAppVersion": [0-9.]*'
+          sleep 15
+          EXPECTED=$(grep -o '"minAppVersion": [0-9.]*' catalog.json)
+          ACTUAL=$(curl -s "http://tpgz89ph6.hd-bkt.clouddn.com/catalog.json" | grep -o '"minAppVersion": [0-9.]*')
+          echo "expected: $EXPECTED, actual: $ACTUAL"
+          [ "$EXPECTED" = "$ACTUAL" ]
