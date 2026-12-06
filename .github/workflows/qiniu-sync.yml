@@ -1,0 +1,76 @@
+# 七牛自动同步 workflow（给 win97-catalog 仓库用）
+# 文件位置：.github/workflows/qiniu-sync.yml
+# 需要的仓库 Secrets（3 个，值由浏览器从七牛控制台取后直接加进 Secrets，不写在这里）：
+#   QINIU_AK     七牛 AccessKey
+#   QINIU_SK     七牛 SecretKey
+#   QINIU_BUCKET 存储空间名
+#
+# 做法说明（2026-12-05 实查）：
+# - 桶是扁平的：catalog.json、*.tendies、*-thumb.jpg、*-preview.mp4 全在根目录，
+#   没有 wallpapers/ 前缀（实测 http://tpgz89ph6.hd-bkt.clouddn.com/four-seasons.tendies 是 200，
+#   /wallpapers/four-seasons.tendies 是 404）。所以 qupload 用 ignore_dir=true，
+#   把 wallpapers/ 里的文件按裸文件名同步到桶根目录。
+# - 坑：仓库 wallpapers/ 里还有一份 Camlo 格式的 catalog.json，
+#   绝不能同步到桶根目录（会盖掉主目录表），用 skip_fixed_strings 把它跳过。
+# - qupload 只传新增或内容变了的文件（check_exists + check_hash），
+#   所以第一次跑是全量追平（只传桶里没有或不一样的），以后每次推只传改动的部分。
+# - 桶里目录表当前还是 minAppVersion 2.907（2026-12-05 23:17 实测），GitHub 上已是 2.917，
+#   第一次跑完要核对桶里变成 2.917。
+# - 不删桶里文件：目录基本只加不减，删包要手动在控制台删。
+name: 同步到七牛
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'catalog.json'
+      - 'wallpapers/**'
+  workflow_dispatch:
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 装 qshell
+        run: |
+          TAG=$(curl -s https://api.github.com/repos/qiniu/qshell/releases/latest | grep '"tag_name"' | cut -d'"' -f4)
+          curl -sL -o qshell "https://github.com/qiniu/qshell/releases/download/${TAG}/qshell-linux-amd64-${TAG}"
+          chmod +x qshell
+          ./qshell -v
+
+      - name: 登录七牛
+        env:
+          QINIU_AK: ${{ secrets.QINIU_AK }}
+          QINIU_SK: ${{ secrets.QINIU_SK }}
+        run: ./qshell account "$QINIU_AK" "$QINIU_SK" qiniu-sync
+
+      - name: 同步壁纸文件到七牛
+        env:
+          QINIU_BUCKET: ${{ secrets.QINIU_BUCKET }}
+        run: |
+          cat > qupload.json <<EOF
+          {
+            "src_dir": "$GITHUB_WORKSPACE/wallpapers",
+            "bucket": "$QINIU_BUCKET",
+            "ignore_dir": true,
+            "overwrite": true,
+            "check_exists": true,
+            "check_hash": true,
+            "rescan_local": true,
+            "skip_fixed_strings": "catalog.json",
+            "skip_suffixes": ".DS_Store"
+          }
+          EOF
+          ./qshell qupload -c 10 qupload.json
+
+      - name: 同步目录表到七牛
+        env:
+          QINIU_BUCKET: ${{ secrets.QINIU_BUCKET }}
+        run: ./qshell fput "$QINIU_BUCKET" catalog.json catalog.json
+
+      - name: 核对桶里目录表版本
+        run: |
+          sleep 5
+          curl -s "http://tpgz89ph6.hd-bkt.clouddn.com/catalog.json" | grep -o '"minAppVersion": [0-9.]*'
