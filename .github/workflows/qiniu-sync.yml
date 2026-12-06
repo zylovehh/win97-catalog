@@ -69,7 +69,7 @@ jobs:
       - name: 同步目录表到七牛
         env:
           QINIU_BUCKET: ${{ secrets.QINIU_BUCKET }}
-        run: ./qshell fput "$QINIU_BUCKET" catalog.json catalog.json
+        run: ./qshell fput --overwrite "$QINIU_BUCKET" catalog.json catalog.json
 
       - name: 核对桶里目录表版本
         run: |
