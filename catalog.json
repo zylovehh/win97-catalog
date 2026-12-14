@@ -14,6 +14,18 @@
       ]
     },
     {
+      "id": "underwater-coral-reef",
+      "title": "海底珊瑚礁",
+      "tags": [
+        "风景"
+      ],
+      "device": "iphone",
+      "downloads": 0,
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/underwater-coral-reef-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/underwater-coral-reef-preview.mp4",
+      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/underwater-coral-reef.tendies"
+    },
+    {
       "id": "spidey-night-nyc",
       "title": "蜘蛛侠·夜巡都市",
       "tags": [
