@@ -1,0 +1,39 @@
+name: Sync incoming underwater coral package
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/incoming-underwater-coral.yml
+
+permissions:
+  contents: write
+
+jobs:
+  sync-incoming-package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Download and verify wallpaper package
+        env:
+          PACKAGE_URL: https://aka.doubaocdn.com/s/gyo1pUJsT2
+          EXPECTED_SHA256: c14f14c83cc676929268d3bd4b106bb9e40561828be2b0cf03415fa37f37a522
+        run: |
+          set -euxo pipefail
+          mkdir -p incoming
+          curl --http1.1 -L --fail --retry 5 --retry-all-errors --retry-delay 2 --connect-timeout 20 --max-time 300 -o incoming/underwater-coral-reef.tendies "$PACKAGE_URL"
+          echo "$EXPECTED_SHA256  incoming/underwater-coral-reef.tendies" | sha256sum -c
+
+      - name: Commit wallpaper package to incoming
+        run: |
+          set -euxo pipefail
+          git config user.name "zylovehh"
+          git config user.email "116480868+zylovehh@users.noreply.github.com"
+          git add incoming/underwater-coral-reef.tendies
+          if ! git diff --cached --quiet; then
+            git commit -m "Add incoming underwater coral reef wallpaper package"
+            git push
+          fi
