@@ -1,0 +1,120 @@
+# 投稿包搬家：把七牛 submissions/ 里的投稿包拉进仓库 submissions-archive/
+# 背景：七牛测试域名约 2027-01-02 回收，回收后连 qshell 都下不了文件，
+# 所以投稿包必须提前搬进仓库，下载改走 cdn.zytendies.cc.cd（EdgeOne 加速 jsDelivr）。
+# 每 6 小时自动跑一次：新投稿进七牛后，最多 6 小时就自动复制进仓库，不用改 App。
+# 只复制、不删七牛原文件；仓库里已有的同名文件内容没变就不重复提交。
+name: 投稿包搬进仓库
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/qiniu-submissions-migrate.yml'
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: submissions-migrate
+  cancel-in-progress: false
+
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            .github
+            submissions-archive
+          sparse-checkout-cone-mode: true
+
+      - name: 装 qshell
+        run: |
+          TAG=$(curl -s https://api.github.com/repos/qiniu/qshell/releases/latest | grep '"tag_name"' | cut -d'"' -f4)
+          curl -sL -o qshell.tar.gz "https://github.com/qiniu/qshell/releases/download/${TAG}/qshell-${TAG}-linux-amd64.tar.gz"
+          tar -xzf qshell.tar.gz
+          chmod +x qshell
+          ./qshell -v
+
+      - name: 登录七牛
+        env:
+          QINIU_AK: ${{ secrets.QINIU_AK }}
+          QINIU_SK: ${{ secrets.QINIU_SK }}
+        run: ./qshell account "$QINIU_AK" "$QINIU_SK" qiniu-sync
+
+      - name: 列出七牛里的投稿包
+        env:
+          QINIU_BUCKET: ${{ secrets.QINIU_BUCKET }}
+        run: |
+          ./qshell listbucket "$QINIU_BUCKET" -o /tmp/all.txt || true
+          grep '^submissions/' /tmp/all.txt > /tmp/submissions-list.txt || true
+          echo "投稿包数量：$(wc -l < /tmp/submissions-list.txt)"
+          cat /tmp/submissions-list.txt
+
+      - name: 下载投稿包
+        env:
+          QINIU_BUCKET: ${{ secrets.QINIU_BUCKET }}
+        run: |
+          mkdir -p /tmp/dl
+          cat > /tmp/qdownload.json <<EOF
+          {
+            "dest_dir": "/tmp/dl",
+            "bucket": "$QINIU_BUCKET",
+            "prefix": "submissions/",
+            "cdn_domain": "http://tpgz89ph6.hd-bkt.clouddn.com"
+          }
+          EOF
+          ./qshell qdownload -c 5 /tmp/qdownload.json
+          find /tmp/dl -type f | sort
+
+      - name: 放进仓库并生成清单
+        run: |
+          mkdir -p submissions-archive
+          python3 - <<'PY'
+          import hashlib, json, os, shutil
+
+          src_root = "/tmp/dl"
+          dst = "submissions-archive"
+          os.makedirs(dst, exist_ok=True)
+          items = []
+          skipped = []
+          for dirpath, _, files in os.walk(src_root):
+              for fn in sorted(files):
+                  src = os.path.join(dirpath, fn)
+                  size = os.path.getsize(src)
+                  if size > 95 * 1024 * 1024:
+                      skipped.append({"name": fn, "size": size, "reason": "超过 95MB，进不了 GitHub 仓库"})
+                      print("跳过大文件", fn, size)
+                      continue
+                  target = os.path.join(dst, fn)
+                  if not (os.path.exists(target) and os.path.getsize(target) == size):
+                      shutil.copyfile(src, target)
+                  h = hashlib.sha256()
+                  with open(target, "rb") as f:
+                      for chunk in iter(lambda: f.read(1 << 20), b""):
+                          h.update(chunk)
+                  items.append({"name": fn, "size": size, "sha256": h.hexdigest()})
+          items.sort(key=lambda x: x["name"])
+          manifest = {"count": len(items), "items": items, "skipped": skipped}
+          with open(os.path.join(dst, "manifest.json"), "w", encoding="utf-8") as f:
+              json.dump(manifest, f, ensure_ascii=False, indent=2)
+          print("清单：", len(items), "个包，跳过", len(skipped), "个")
+          for i in items:
+              print(i["name"], i["size"])
+          PY
+
+      - name: 提交回仓库
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add submissions-archive
+          if git diff --cached --quiet; then
+            echo "没有新投稿包，不用提交"
+          else
+            git commit -m "投稿包搬进仓库：从七牛 submissions/ 同步"
+            git push
+          fi
