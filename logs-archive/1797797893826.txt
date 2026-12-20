@@ -1,0 +1,18 @@
+壁纸匣 V3.1.7 (build 32) · iOS 27.0 · iPhone
+
+没配对：走描述符直写路（只写一个描述符目录，不碰表和偏好）。
+restore: 设备系统构建号：24A437。
+restore: 这个构建号还没验证过装包，装完核验通过会记下来。
+共享抽屉体检：组 group.9507a057eae91393.4 能用，容器在 /private/var/mobile/Containers/Shared/AppGroup/F7EEAA05-556E-40BA-AC6C-1EAA990C48CC
+已知容器路径：/private/var/mobile/Containers/Data/Application/4A0452CF-E387-41B4-B9C0-2131D1D93EE7（商店目录在，身份核对通过，不用再扫）。
+备料直接用（0.0s）：导入时已解包改号补配置，安装只差写盘。
+商店代际目录：61；写入代际：61。
+安装文件夹 UUID：3F0591ED-A847-49D9-B1BB-45D7AFB8572C（包里原 UUID 09E9B685-7456-4856-9C10-47DF26B76C33 只当映射键，不直接落盘）。
+直写 /private/var/mobile/Containers/Data/Application/4A0452CF-E387-41B4-B9C0-2131D1D93EE7/Library/Application Support/PRBPosterExtensionDataStore/61/Extensions/com.apple.WallpaperKit.CollectionsPoster/descriptors/3F0591ED-A847-49D9-B1BB-45D7AFB8572C（353 个文件 40463720 字节，暂存校验通过，原子改名落盘）。
+写后核验通过（0.1s）：商店目录里数到 353 个文件 40463720 字节，和源一致。
+刷新：GalleryCache 清了 1 项（只清缓存，描述符没动）。
+刷新：偏好已写（PBF 两键 + 26.4+ 持久化键，已有内容合并保留）。
+删除刷新：已发系统通知 PBF_RESET_FILE_PROTECTIONS（rc=0）。
+删除刷新：已发系统通知 PBF_LOCALE_DID_CHANGE（rc=0）。
+restore: json={"channel":"restore_test","container":"\/private\/var\/mobile\/Containers\/Data\/Application\/4A0452CF-E387-41B4-B9C0-2131D1D93EE7","descriptors":[{"ok":true,"target":"\/private\/var\/mobile\/Containers\/Data\/Application\/4A0452CF-E387-41B4-B9C0-2131D1D93EE7\/Library\/Application Support\/PRBPosterExtensionDataStore\/61\/Extensions\/com.apple.WallpaperKit.CollectionsPoster\/descriptors\/3F0591ED-A847-49D9-B1BB-45D7AFB8572C"}],"elapsed_seconds":0.13896703720092773,"escape":{"detail":"class 7 第 1 组 flags","ok":true},"method":"descriptor-only","mode":"backup","refresh_combo":{"gallery_cache_cleared":true,"notified":true,"preferences_written":true},"success":true,"verified":true}
+restore: openApplicationWithBundleID: 调用返回 true。
