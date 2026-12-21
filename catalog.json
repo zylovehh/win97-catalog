@@ -28,6 +28,45 @@
       "downloads": 0
     },
     {
+      "id": "baizi",
+      "title": "砂狼白子",
+      "tags": [
+        "动漫"
+      ],
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/baizi-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/baizi-preview.mp4",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/baizi.tendies",
+      "pinned": false,
+      "downloads": 0,
+      "device": "iphone"
+    },
+    {
+      "id": "kanshi-chuanhai",
+      "title": "看石穿海",
+      "tags": [
+        "风景"
+      ],
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/kanshi-chuanhai-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/kanshi-chuanhai-preview.mp4",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/kanshi-chuanhai.tendies",
+      "pinned": false,
+      "downloads": 0,
+      "device": "iphone"
+    },
+    {
+      "id": "blue-angel",
+      "title": "蓝空小天使",
+      "tags": [
+        "动漫"
+      ],
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/blue-angel-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/blue-angel-preview.mp4",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/blue-angel.tendies",
+      "pinned": false,
+      "downloads": 0,
+      "device": "iphone"
+    },
+    {
       "id": "autumn-hills",
       "title": "秋日山丘",
       "tags": [
@@ -2531,5 +2570,5 @@
       "title": "陈奕迅"
     }
   ],
-  "updatedAt": 1797862048
+  "updatedAt": 1797864723
 }
