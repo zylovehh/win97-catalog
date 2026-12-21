@@ -28,6 +28,84 @@
       "downloads": 0
     },
     {
+      "id": "autumn-hills",
+      "title": "秋日山丘",
+      "tags": [
+        "风景"
+      ],
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/autumn-hills-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/autumn-hills-preview.mp4",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/autumn-hills.tendies",
+      "pinned": false,
+      "downloads": 0,
+      "device": "iphone"
+    },
+    {
+      "id": "cute-dog",
+      "title": "可爱狗狗靠背",
+      "tags": [
+        "其他"
+      ],
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cute-dog-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cute-dog-preview.mp4",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cute-dog.tendies",
+      "pinned": false,
+      "downloads": 0,
+      "device": "iphone"
+    },
+    {
+      "id": "star-tree",
+      "title": "星落成树",
+      "tags": [
+        "简约"
+      ],
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/star-tree-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/star-tree-preview.mp4",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/star-tree.tendies",
+      "pinned": false,
+      "downloads": 0,
+      "device": "iphone"
+    },
+    {
+      "id": "xuehai-yinhang",
+      "title": "雪海引航",
+      "tags": [
+        "风景"
+      ],
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/xuehai-yinhang-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/xuehai-yinhang-preview.mp4",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/xuehai-yinhang.tendies",
+      "pinned": false,
+      "downloads": 0,
+      "device": "iphone"
+    },
+    {
+      "id": "share-fries",
+      "title": "薯条分你一半",
+      "tags": [
+        "其他"
+      ],
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/share-fries-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/share-fries-preview.mp4",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/share-fries.tendies",
+      "pinned": false,
+      "downloads": 0,
+      "device": "iphone"
+    },
+    {
+      "id": "minecraft-chicken",
+      "title": "我的世界小鸡",
+      "tags": [
+        "游戏"
+      ],
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/minecraft-chicken-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/minecraft-chicken-preview.mp4",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/minecraft-chicken.tendies",
+      "pinned": false,
+      "downloads": 0,
+      "device": "iphone"
+    },
+    {
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/CITY-thumb-1797807153.jpg",
       "id": "CITY",
       "pinned": false,
@@ -2453,5 +2531,5 @@
       "title": "陈奕迅"
     }
   ],
-  "updatedAt": 1797816541
+  "updatedAt": 1797862048
 }
