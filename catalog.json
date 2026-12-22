@@ -31,8 +31,7 @@
    "id": "gothic",
    "title": "哥特",
    "tags": [
-    "人物",
-    "深景"
+    "人物"
    ],
    "device": "iphone",
    "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gothic-thumb.jpg",
@@ -2583,5 +2582,5 @@
    "title": "陈奕迅"
   }
  ],
- "updatedAt": 1797910033
+ "updatedAt": 1797910060
 }
