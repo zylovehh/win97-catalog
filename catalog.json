@@ -28,6 +28,19 @@
    "downloads": 0
   },
   {
+   "id": "gothic",
+   "title": "哥特",
+   "tags": [
+    "人物",
+    "深景"
+   ],
+   "device": "iphone",
+   "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gothic-thumb.jpg",
+   "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gothic-preview.mp4",
+   "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gothic.tendies",
+   "downloads": 0
+  },
+  {
    "id": "baizi",
    "title": "砂狼白子",
    "tags": [
@@ -2570,5 +2583,5 @@
    "title": "陈奕迅"
   }
  ],
- "updatedAt": 1797898750
+ "updatedAt": 1797910033
 }
