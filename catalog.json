@@ -28,6 +28,18 @@
    "downloads": 0
   },
   {
+   "id": "colossal-titan",
+   "title": "超大型巨人",
+   "tags": [
+    "动漫"
+   ],
+   "device": "iphone",
+   "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/colossal-titan-thumb.jpg",
+   "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/colossal-titan-preview.mp4",
+   "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/colossal-titan.tendies",
+   "downloads": 0
+  },
+  {
    "id": "gothic",
    "title": "哥特",
    "tags": [
@@ -2582,5 +2594,5 @@
    "title": "陈奕迅"
   }
  ],
- "updatedAt": 1797910060
+ "updatedAt": 1798032345
 }
