@@ -181,6 +181,19 @@
    "device": "iphone"
   },
   {
+   "id": "native-15",
+   "title": "阿波罗",
+   "tags": [
+    "苹果"
+   ],
+   "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/apollo-thumb.jpg",
+   "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/apollo-preview.mp4",
+   "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-15.tendies",
+   "device": "iphone",
+   "pinned": false,
+   "downloads": 0
+  },
+  {
    "device": "iphone",
    "downloads": 0,
    "id": "native-18pro",
@@ -228,19 +241,6 @@
    "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-16-thumb.jpg",
    "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-16-preview.mp4",
    "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-16.tendies",
-   "device": "iphone",
-   "pinned": false,
-   "downloads": 0
-  },
-  {
-   "id": "native-15",
-   "title": "阿波罗",
-   "tags": [
-    "苹果"
-   ],
-   "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/apollo-thumb.jpg",
-   "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/apollo-preview.mp4",
-   "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-15.tendies",
    "device": "iphone",
    "pinned": false,
    "downloads": 0
@@ -2710,5 +2710,5 @@
    "title": "陈奕迅"
   }
  ],
- "updatedAt": 1798148800
+ "updatedAt": 1798149100
 }
