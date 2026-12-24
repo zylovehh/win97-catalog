@@ -28,6 +28,18 @@
    "downloads": 0
   },
   {
+   "id": "luoxue-christmas",
+   "title": "落雪圣诞",
+   "tags": [
+    "风景"
+   ],
+   "device": "iphone",
+   "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/luoxue-christmas-thumb.jpg",
+   "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/luoxue-christmas-preview.mp4",
+   "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/luoxue-christmas.tendies",
+   "downloads": 0
+  },
+  {
    "id": "colossal-titan",
    "title": "超大型巨人",
    "tags": [
@@ -2594,5 +2606,5 @@
    "title": "陈奕迅"
   }
  ],
- "updatedAt": 1798032345
+ "updatedAt": 1798077971
 }
