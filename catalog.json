@@ -247,12 +247,12 @@
  },
  {
   "id": "native-15",
-  "title": "原生 15",
+  "title": "阿波罗",
   "tags": [
    "苹果"
   ],
-  "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-15-thumb.jpg",
-  "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-15-preview.mp4",
+  "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/apollo-thumb.jpg",
+  "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/apollo-preview.mp4",
   "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-15.tendies",
   "device": "iphone",
   "pinned": false,
@@ -2710,5 +2710,5 @@
    "title": "陈奕迅"
   }
  ],
- "updatedAt": 1798147900
+ "updatedAt": 1798148200
 }
