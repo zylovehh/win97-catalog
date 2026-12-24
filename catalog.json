@@ -259,6 +259,19 @@
    "downloads": 0
   },
   {
+   "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/iPhone15Pro-Titanium-Black-thumb-1797807391.jpg",
+   "downloads": 0,
+   "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/iPhone15Pro-Titanium-Black.tendies",
+   "device": "iphone",
+   "title": "原生 15pro",
+   "pinned": false,
+   "tags": [
+    "动漫"
+   ],
+   "id": "iPhone15Pro-Titanium-Black",
+   "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/iPhone15Pro-Titanium-Black-preview-1797807333.mp4"
+  },
+  {
    "id": "native-14pro2",
    "title": "原生 14pro",
    "tags": [
@@ -589,19 +602,6 @@
     "简约"
    ],
    "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/silver-wing-night-preview.mp4"
-  },
-  {
-   "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/iPhone15Pro-Titanium-Black-thumb-1797807391.jpg",
-   "downloads": 0,
-   "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/iPhone15Pro-Titanium-Black.tendies",
-   "device": "iphone",
-   "title": "iPhone15ProBlack",
-   "pinned": false,
-   "tags": [
-    "动漫"
-   ],
-   "id": "iPhone15Pro-Titanium-Black",
-   "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/iPhone15Pro-Titanium-Black-preview-1797807333.mp4"
   },
   {
    "pinned": false,
@@ -2710,5 +2710,5 @@
    "title": "陈奕迅"
   }
  ],
- "updatedAt": 1798148500
+ "updatedAt": 1798148800
 }
