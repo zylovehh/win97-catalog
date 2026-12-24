@@ -219,6 +219,71 @@
    "device": "iphone",
    "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/CITY-preview-1797805510.mp4"
   },
+ {
+  "id": "native-16pro",
+  "title": "原生 16pro",
+  "tags": [
+   "苹果"
+  ],
+  "thumbnail": "wallpapers/native-16pro-thumb.jpg",
+  "preview": "wallpapers/native-16pro-preview.mp4",
+  "package": "wallpapers/native-16pro.tendies",
+  "device": "iphone",
+  "pinned": false,
+  "downloads": 0
+ },
+ {
+  "id": "native-16",
+  "title": "原生 16",
+  "tags": [
+   "苹果"
+  ],
+  "thumbnail": "wallpapers/native-16-thumb.jpg",
+  "preview": "wallpapers/native-16-preview.mp4",
+  "package": "wallpapers/native-16.tendies",
+  "device": "iphone",
+  "pinned": false,
+  "downloads": 0
+ },
+ {
+  "id": "native-15",
+  "title": "原生 15",
+  "tags": [
+   "苹果"
+  ],
+  "thumbnail": "wallpapers/native-15-thumb.jpg",
+  "preview": "wallpapers/native-15-preview.mp4",
+  "package": "wallpapers/native-15.tendies",
+  "device": "iphone",
+  "pinned": false,
+  "downloads": 0
+ },
+ {
+  "id": "native-14pro",
+  "title": "原生 14pro",
+  "tags": [
+   "苹果"
+  ],
+  "thumbnail": "wallpapers/native-14pro-thumb.jpg",
+  "preview": "wallpapers/native-14pro-preview.mp4",
+  "package": "wallpapers/native-14pro.tendies",
+  "device": "iphone",
+  "pinned": false,
+  "downloads": 0
+ },
+ {
+  "id": "native-se3",
+  "title": "原生 SE3",
+  "tags": [
+   "苹果"
+  ],
+  "thumbnail": "wallpapers/native-se3-thumb.jpg",
+  "preview": "wallpapers/native-se3-preview.mp4",
+  "package": "wallpapers/native-se3.tendies",
+  "device": "iphone",
+  "pinned": false,
+  "downloads": 0
+ },
   {
    "title": "小鸟游六花",
    "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/takanashi-rikka-thumb-1797812100.jpg",
@@ -2632,5 +2697,5 @@
    "title": "陈奕迅"
   }
  ],
- "updatedAt": 1798146200
+ "updatedAt": 1798147000
 }
