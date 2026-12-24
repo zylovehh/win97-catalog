@@ -194,6 +194,19 @@
    "title": "原生 18pro"
   },
   {
+   "device": "iphone",
+   "downloads": 0,
+   "id": "native-17pro",
+   "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-17pro.tendies",
+   "pinned": false,
+   "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-17pro-preview.mp4",
+   "tags": [
+    "苹果"
+   ],
+   "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-17pro-thumb.jpg",
+   "title": "原生 17pro"
+  },
+  {
    "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/CITY-thumb-1797807153.jpg",
    "id": "CITY",
    "pinned": false,
@@ -2619,5 +2632,5 @@
    "title": "陈奕迅"
   }
  ],
- "updatedAt": 1798145907
+ "updatedAt": 1798146200
 }
