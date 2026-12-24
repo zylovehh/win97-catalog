@@ -284,6 +284,19 @@
   "pinned": false,
   "downloads": 0
  },
+ {
+  "id": "native-air",
+  "title": "原生 Air",
+  "tags": [
+   "苹果"
+  ],
+  "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-air-thumb.jpg",
+  "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-air-preview.mp4",
+  "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-air.tendies",
+  "device": "iphone",
+  "pinned": false,
+  "downloads": 0
+ },
   {
    "title": "小鸟游六花",
    "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/takanashi-rikka-thumb-1797812100.jpg",
@@ -2697,5 +2710,5 @@
    "title": "陈奕迅"
   }
  ],
- "updatedAt": 1798147600
+ "updatedAt": 1798147900
 }
