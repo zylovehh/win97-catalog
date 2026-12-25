@@ -17,25 +17,21 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Download and verify catalog files
+      - name: Download and verify root catalog
         env:
           ROOT_URL: https://aka.doubaocdn.com/s/UsKx27WFiz
-          CAMLO_URL: https://aka.doubaocdn.com/s/EURmSMTFI5
         run: |
           set -euxo pipefail
-          mkdir -p wallpapers
           curl --http1.1 -L --fail --retry 5 --retry-all-errors --retry-delay 2 --connect-timeout 20 --max-time 300 -o catalog.json "$ROOT_URL"
-          curl --http1.1 -L --fail --retry 5 --retry-all-errors --retry-delay 2 --connect-timeout 20 --max-time 300 -o wallpapers/catalog.json "$CAMLO_URL"
           sha256sum -c <<'EOF'
           c759c30e95ac8d34e628e19af554fba255736a2b2f94ed8ca82a1a9b2fd7465a  catalog.json
-          267d5ce451a3cd9cd79f5a7dc142ca0ba5ad39c66f74ae0d79cbbe4cc157319e  wallpapers/catalog.json
           EOF
 
-      - name: Commit catalog updates
+      - name: Commit root catalog
         run: |
           git config user.name "zylovehh"
           git config user.email "116480868+zylovehh@users.noreply.github.com"
-          git add catalog.json wallpapers/catalog.json
+          git add catalog.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(catalog): switch native-15 (apollo) and JOJO18-1K package links to raw.githubusercontent.com direct links"
             git push
