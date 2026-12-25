@@ -1,0 +1,157 @@
+壁纸匣 V3.1.8 (build 33) · iOS 27.3 · iPhone
+
+备料：新编号 94845（装包时包里所有编号统一换成它）。
+身份文件原值「9114」→ 改成「94845」（清单、文件名前缀都用这个数）。
+深景补齐：浮动层已带 Clownfish_ 前缀，跳过改名（配置照补）。
+深景补齐：渲染配置已补上。
+备料完成。
+restore: 导入的包不是加密版，已转成 ZYLOVEv1 加密版（25702858 字节 → 25702918 字节）。
+备料：新编号 39309（装包时包里所有编号统一换成它）。
+身份文件原值「7400」→ 改成「39309」（清单、文件名前缀都用这个数）。
+Wallpaper.plist 里改了 3 处文件名前缀（→39309）。
+com.apple.posterkit.provider.contents.userInfo 里改了 1 处文件名前缀（→39309）。
+深景补齐：浮动层加了 Clownfish_ 前缀。
+深景补齐：渲染配置已补上。
+备料完成。
+备料：新编号 29035（装包时包里所有编号统一换成它）。
+身份文件原值「9005」→ 改成「29035」（清单、文件名前缀都用这个数）。
+Wallpaper.plist 里改了 3 处文件名前缀（→29035）。
+com.apple.posterkit.provider.contents.userInfo 里改了 1 处文件名前缀（→29035）。
+深景补齐：浮动层加了 Clownfish_ 前缀。
+深景补齐：渲染配置已补上。
+备料完成。
+备料：新编号 14689（装包时包里所有编号统一换成它）。
+身份文件原值「9039」→ 改成「14689」（清单、文件名前缀都用这个数）。
+Wallpaper.plist 里改了 2 处文件名前缀（→14689）。
+com.apple.posterkit.provider.contents.userInfo 里改了 1 处文件名前缀（→14689）。
+深景补齐：浮动层已带 Clownfish_ 前缀，跳过改名（配置照补）。
+深景补齐：渲染配置已补上。
+备料完成。
+备料：新编号 89214（装包时包里所有编号统一换成它）。
+身份文件原值「9054」→ 改成「89214」（清单、文件名前缀都用这个数）。
+Wallpaper.plist 里改了 2 处文件名前缀（→89214）。
+com.apple.posterkit.provider.contents.userInfo 里改了 1 处文件名前缀（→89214）。
+深景补齐：浮动层已带 Clownfish_ 前缀，跳过改名（配置照补）。
+深景补齐：渲染配置已补上。
+备料完成。
+备料：新编号 59043（装包时包里所有编号统一换成它）。
+身份文件原值「9114」→ 改成「59043」（清单、文件名前缀都用这个数）。
+深景补齐：浮动层已带 Clownfish_ 前缀，跳过改名（配置照补）。
+深景补齐：渲染配置已补上。
+备料完成。
+备料：新编号 87742（装包时包里所有编号统一换成它）。
+身份文件原值「9069」→ 改成「87742」（清单、文件名前缀都用这个数）。
+Wallpaper.plist 里改了 2 处文件名前缀（→87742）。
+com.apple.posterkit.provider.contents.userInfo 里改了 1 处文件名前缀（→87742）。
+深景补齐：浮动层已带 Clownfish_ 前缀，跳过改名（配置照补）。
+深景补齐：渲染配置已补上。
+备料完成。
+备料：新编号 26320（装包时包里所有编号统一换成它）。
+身份文件原值「9069」→ 改成「26320」（清单、文件名前缀都用这个数）。
+Wallpaper.plist 里改了 2 处文件名前缀（→26320）。
+com.apple.posterkit.provider.contents.userInfo 里改了 1 处文件名前缀（→26320）。
+深景补齐：浮动层已带 Clownfish_ 前缀，跳过改名（配置照补）。
+深景补齐：渲染配置已补上。
+备料完成。
+—— 通用通道安装开始 ——
+通用：系统 iOS 27.3，包 B34E7B38-1A96-4D6E-A592-A3251FBB1F89，大小 31360839 字节。
+LaunchServices 两个框架都没载入（系统没给），指路法作废。
+LSApplicationProxy 指到容器：/var/mobile。
+LSApplicationWorkspace 单例上没有 objectForApplicationWithIdentifier:，这条指路法不行。
+指到的不是数据容器，是这个：/var/mobile。
+通用：没有现成壁纸库，跳过备份（首次安装）。
+通用：没有导入令牌，走原有领权（要令牌可打开令牌助手拿一个）。
+通用：进通道：堆体检正常。
+通用：签名核对：siri=present team=43F2YNUSY8 appid=43F2YNUSY8.app.guava6473.sunrise3407 bundleMatch=NO profile=yes siriInProfile=yes。
+通用：注意：包名与签名不一致（签名 app id 是 43F2YNUSY8.app.guava6473.sunrise3407，实际包名不是它的后缀）。直路书签会被服务直接拒，先走 fid 路；若 fid 路也不通，把包名改成签名 app id 的后缀再签一次。
+通用：对照测试：系统快捷指令中心（同一服务的官方入口）…
+通用：对照测试：系统入口也失败：IntentsErrorDomain 7001 → 服务在这台设备上没正常干活。
+通用：连接 VoiceShortcuts 服务…
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: CONTROL getVoiceShortcuts -> NO REPLY within 8s
+通用：探测没回音（harness control did not reply，接口走的真实协议），重置连接后直接试领权。
+通用：提示：若设备上 Siri 与听写被关（设置 → Siri 与搜索，或屏幕使用时间有限制），这个服务可能没在跑，开一下再试更稳。
+通用：领权前：堆体检正常。
+通用：给应用容器目录领访问权（fid 路优先）…
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: CONTROL getVoiceShortcuts -> NO REPLY within 8s
+win97: connection was interrupted/invalidated — rebuilding before the next call
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: CONTROL getVoiceShortcuts -> NO REPLY within 8s
+win97: carrier: 还没选过载体，选一次以后会记住
+win97: connection was interrupted/invalidated — rebuilding before the next call
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: CONTROL getVoiceShortcuts -> NO REPLY within 8s
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: carrier: 自领没成（no reply within 8.00s），等选载体或导入令牌兜底
+通用：fid 路没通（no carrier bookmark），换直路…
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: CONTROL getVoiceShortcuts -> NO REPLY within 8s
+通用：再换 photos 路（借云盘书签）…
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: CONTROL getVoiceShortcuts -> NO REPLY within 8s
+win97: connection was interrupted/invalidated — rebuilding before the next call
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: CONTROL getVoiceShortcuts -> NO REPLY within 8s
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: carrier: 自领没成（no reply within 8.00s），等选载体或导入令牌兜底
+通用：第一轮没通，等 3 秒后整轮重试一次（全新连接）…
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: CONTROL getVoiceShortcuts -> NO REPLY within 8s
+通用：重试连接：仍无回音（no reply within 8s）。
+通用：重试领权（fid 路 → 直路 → photos 路）…
+win97: connection was interrupted/invalidated — rebuilding before the next call
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: CONTROL getVoiceShortcuts -> NO REPLY within 8s
+win97: connection was interrupted/invalidated — rebuilding before the next call
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: CONTROL getVoiceShortcuts -> NO REPLY within 8s
+win97: connection was interrupted/invalidated — rebuilding before the next call
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: CONTROL getVoiceShortcuts -> NO REPLY within 8s
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: carrier: 自领没成（no reply within 8.00s），等选载体或导入令牌兜底
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: CONTROL getVoiceShortcuts -> NO REPLY within 8s
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: CONTROL getVoiceShortcuts -> NO REPLY within 8s
+win97: connection was interrupted/invalidated — rebuilding before the next call
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: CONTROL getVoiceShortcuts -> NO REPLY within 8s
+win97: !! INTERRUPTED
+win97: proxy error: NSCocoaErrorDomain 4097 无法与帮助程序通信。
+win97: carrier: 自领没成（no reply within 8.00s），等选载体或导入令牌兜底
+通用：容器目录没打通（no carrier）。
+通用：包名与签名不一致时，直路和需要 daemon 的兜底路都会被拒：把包名改成签名 app id 的后缀（43F2YNUSY8.app.guava6473.sunrise3407 去掉团队号前缀）重签，是最直接的修法。
+通用：缺书签载体：这条路要借 iCloud 云盘的文件当跳板，确认设备登录了 iCloud 且云盘已开启。
+通用：兜底办法：打开令牌助手，点「拿令牌」再点「复制」，回状态页「导入令牌」粘贴保存，然后重装一次。
+通用：安装失败，耗时 147.2 秒。
+通用：失败阶段详情：通用：权限没拿到。把日志发回来排查；备份在 /private/var/mobile/Containers/Data/Application/A9CB9006-F226-4979-B4AF-E31A8785D896/tmp，设备没动过，可放心重试或改走其他档位。
+通用：错误域 Win97.RestoreTest.StepError，错误码 1：未能完成操作。（Win97.RestoreTest.StepError错误1。）
+改名：2342.png → 87742.png
+改名：7400.WWDC_2022_Background-390w-844h@3x~iphone.ca → 87742.WWDC_2022_Background-390w-844h@3x~iphone.ca
+改名：7400.WWDC_2022_Foreground-390w-844h@3x~iphone.ca → 87742.WWDC_2022_Foreground-390w-844h@3x~iphone.ca
+改名：7400.WWDC_2022-390w-844h@3x~iphone.wallpaper → 87742.WWDC_2022-390w-844h@3x~iphone.wallpaper
+改名：121212121.png → 26320.png
+改名：76767.png → 26320.png
+改名：2342.png → 26320.png
+改名：7400.WWDC_2022_Background-390w-844h@3x~iphone.ca → 26320.WWDC_2022_Background-390w-844h@3x~iphone.ca
+改名：7400.WWDC_2022_Foreground-390w-844h@3x~iphone.ca → 26320.WWDC_2022_Foreground-390w-844h@3x~iphone.ca
+改名：7400.WWDC_2022-390w-844h@3x~iphone.wallpaper → 26320.WWDC_2022-390w-844h@3x~iphone.wallpaper
