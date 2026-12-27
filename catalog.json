@@ -2,6 +2,20 @@
   "minAppVersion": 3.014,
   "items": [
     {
+      "id": "wp-my64smgm",
+      "title": "蜘蛛侠，",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my64smgm.tendies",
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my64smgm-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my64smgm-preview.mp4",
+      "tags": [
+        "其他"
+      ],
+      "device": "iphone",
+      "pinned": false,
+      "downloads": 0,
+      "createdAt": 1798393071.337
+    },
+    {
       "id": "1",
       "title": "小丑 1",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/1.tendies",
@@ -2769,5 +2783,5 @@
       "pinned": false
     }
   ],
-  "updatedAt": 1798334841
+  "updatedAt": 1798393071
 }
