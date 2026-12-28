@@ -63,3 +63,17 @@ let expectedLength = header.dropFirst(28).withUnsafeBytes {
 - [ ] version.json mirrors 只留香港线（旧版 App 刷新配置后只走香港，宽限放行）
 - [ ] Worker 上传在私有仓库仍能写（GH_TOKEN 权限不变，私有照样能写）
 - [ ] 转私有后验：raw/jsDelivr 无钥匙拉不到、香港带钥匙/旧 UA 能拉、投稿审核能进目录
+
+## 配置灵活化（哥哥 2026-12-29 定：改线不用编 App）
+- version.json 新增 `catalog` 节（已推 win97 仓库 1110c12 + 同步香港三处）：
+  `routes` 目录地址顺序、`packageBase` 旧包地址、`package2Base` 新包地址、
+  `enc:"BIZHIXIA2"`、`keyVersion:2`、`keyEndpoint:"/decrypt-key"`（拼 api 线）、
+  `adminRepo{owner,repo,branch,apiBase}`。mirrors 只剩香港线。
+- App 读法：查更新拉 version.json 时把 catalog 节存本地；目录/包/钥匙规则
+  全按配置走，配置拉不到用内置香港兜底。以后换域名/加线/轮换钥匙版本
+  只改服务器配置，不用发新版。
+- 管理号第二线：只有管理员登入且本机钥匙串有 GitHub 钥匙时，香港线拉不到
+  才用 `adminRepo.apiBase + 路径`（Contents 接口，头
+  `Authorization: Bearer <钥匙串里的钥匙>`、`Accept: application/vnd.github.raw`）
+  拉私有仓库的 catalog.json/wallpapers 包。普通用户没这把钥匙，
+  只有香港线，配置里也不下发任何钥匙值。
