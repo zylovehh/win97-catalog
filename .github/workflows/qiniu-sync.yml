@@ -27,6 +27,13 @@ on:
       - 'wallpapers/**'
   workflow_dispatch:
 
+# 并发排队：同一时间只跑一次同步。入目录连推多个提交时，
+# 中间的排队运行会被更新的顶掉，只让最新一次最后完成，
+# 避免旧目录表后完成盖掉新表（2026-12-28 七牛 212 张盖 213 张教训）。
+concurrency:
+  group: qiniu-sync
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
@@ -77,7 +84,15 @@ jobs:
       - name: 核对桶里目录表版本
         run: |
           sleep 15
-          EXPECTED=$(grep -o '"minAppVersion": [0-9.]*' catalog.json)
-          ACTUAL=$(curl -s "http://tpgz89ph6.hd-bkt.clouddn.com/catalog.json" | grep -o '"minAppVersion": [0-9.]*')
-          echo "expected: $EXPECTED, actual: $ACTUAL"
-          [ "$EXPECTED" = "$ACTUAL" ]
+          curl -s "http://tpgz89ph6.hd-bkt.clouddn.com/catalog.json" -o /tmp/qiniu-catalog.json
+          python3 - <<'PY'
+          import json, sys
+          exp = json.load(open('catalog.json'))
+          act = json.load(open('/tmp/qiniu-catalog.json'))
+          print(f"expected: updatedAt={exp.get('updatedAt')} items={len(exp['items'])} minAppVersion={exp.get('minAppVersion')}")
+          print(f"actual:   updatedAt={act.get('updatedAt')} items={len(act['items'])} minAppVersion={act.get('minAppVersion')}")
+          ok = (exp.get('updatedAt') == act.get('updatedAt')
+                and len(exp['items']) == len(act['items'])
+                and exp.get('minAppVersion') == act.get('minAppVersion'))
+          sys.exit(0 if ok else 1)
+          PY
