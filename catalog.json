@@ -2,6 +2,23 @@
   "minAppVersion": 3.014,
   "items": [
     {
+      "id": "wp-my98861o",
+      "title": "天线宝宝",
+      "package": "https://hk.zytendies.cc.cd/wallpapers2/wp-my98861o.tendies",
+      "package2": "https://hk.zytendies.cc.cd/wallpapers2/wp-my98861o.tendies",
+      "enc2": "BIZHIXIA2",
+      "keyVersion": 2,
+      "thumbnail": "https://hk.zytendies.cc.cd/gh/zylovehh/win97-catalog@main/wallpapers/wp-my98861o-thumb.jpg",
+      "preview": "https://hk.zytendies.cc.cd/gh/zylovehh/win97-catalog@main/wallpapers/wp-my98861o-preview.mp4",
+      "tags": [
+        "其他"
+      ],
+      "device": "iphone",
+      "pinned": false,
+      "downloads": 0,
+      "createdAt": 1798580237.241
+    },
+    {
       "id": "wp-my983itq",
       "title": "水冰月，",
       "package": "https://hk.zytendies.cc.cd/wallpapers2/wp-my983itq.tendies",
@@ -3439,5 +3456,5 @@
       "package2": "https://hk.zytendies.cc.cd/wallpapers2/eason_chan.tendies"
     }
   ],
-  "updatedAt": 1798580024
+  "updatedAt": 1798580237
 }
