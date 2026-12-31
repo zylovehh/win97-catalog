@@ -18,7 +18,7 @@
     {
       "id": "wp-my98861o",
       "title": "天线宝宝",
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/wp-my98861o.tendies",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my98861o.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my98861o-thumb.jpg",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my98861o-preview.mp4",
       "tags": [
@@ -32,7 +32,7 @@
     {
       "id": "wp-my983itq",
       "title": "水冰月，",
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/wp-my983itq.tendies",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my983itq.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my983itq-thumb.jpg",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my983itq-preview.mp4",
       "tags": [
@@ -94,7 +94,7 @@
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my500inn-preview.mp4",
       "createdAt": 1798324579.326,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my500inn-thumb.jpg",
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/wp-my500inn.tendies",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my500inn.tendies",
       "device": "iphone",
       "title": "小丑"
     },
@@ -104,7 +104,7 @@
       "id": "o-i-e-e",
       "downloads": 0,
       "device": "iphone",
-      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/o-i-e-e.tendies",
+      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/o-i-e-e.tendies",
       "tags": [
         "动漫"
       ],
@@ -297,7 +297,7 @@
     },
     {
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/apollo-thumb.jpg",
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/native-15.tendies",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-15.tendies",
       "title": "阿波罗",
       "device": "iphone",
       "tags": [
@@ -566,7 +566,7 @@
       ],
       "title": "3105 猫",
       "downloads": 0,
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/cat-3105-deep.tendies",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cat-3105-deep.tendies",
       "pinned": false,
       "id": "猫咪_3105_深",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E7%8C%AB%E5%92%AA_3105_%E6%B7%B1-preview.mov",
@@ -729,7 +729,7 @@
       "downloads": 0,
       "device": "iphone",
       "id": "双帝之战",
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/%E5%8F%8C%E5%B8%9D%E4%B9%8B%E6%88%98.tendies"
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E5%8F%8C%E5%B8%9D%E4%B9%8B%E6%88%98.tendies"
     },
     {
       "device": "iphone",
@@ -884,7 +884,7 @@
         "动漫"
       ],
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/makima-thumb.jpg",
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/makima.tendies",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/makima.tendies",
       "pinned": false
     },
     {
@@ -911,7 +911,7 @@
       "pinned": false,
       "id": "zootopia-cast",
       "device": "iphone",
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/zootopia-cast.tendies"
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-cast.tendies"
     },
     {
       "tags": [
@@ -1047,7 +1047,7 @@
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/kurumi-tokisaki-thumb.jpg",
       "pinned": false,
       "device": "iphone",
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/kurumi-tokisaki.tendies",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/kurumi-tokisaki.tendies",
       "tags": [
         "动漫"
       ],
@@ -1106,7 +1106,7 @@
       "title": "动物城夕阳",
       "downloads": 0,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-sunset-preview.mp4",
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/zootopia-sunset.tendies"
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-sunset.tendies"
     },
     {
       "title": "二郎神 2",
@@ -1119,7 +1119,7 @@
         "动漫"
       ],
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/erlangshen-2-thumb.jpg",
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/erlangshen-2.tendies"
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/erlangshen-2.tendies"
     },
     {
       "id": "moon-1",
@@ -1140,7 +1140,7 @@
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gardenia-thumb.jpg",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gardenia-preview.mp4",
       "device": "iphone",
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/gardenia.tendies",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gardenia.tendies",
       "tags": [
         "风景"
       ],
@@ -1254,7 +1254,7 @@
     {
       "downloads": 0,
       "device": "iphone",
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/er-ha.tendies",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/er-ha.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/er-ha-thumb-1797811589.jpg",
       "id": "er-ha",
       "title": "二哈",
@@ -1267,7 +1267,7 @@
     {
       "id": "zootopia-glasses",
       "downloads": 0,
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/zootopia-glasses.tendies",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-glasses.tendies",
       "device": "iphone",
       "preview": "",
       "title": "动物城眼镜",
@@ -1377,7 +1377,7 @@
       "pinned": false,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/hanamichi-sakuragi-thumb-1797809994.jpg",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/hanamichi-sakuragi-preview-1797809989.mp4",
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/hanamichi-sakuragi.tendies",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/hanamichi-sakuragi.tendies",
       "downloads": 0,
       "id": "hanamichi-sakuragi"
     },
@@ -1502,7 +1502,7 @@
       "title": "露思 1",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zhao-lusi-1-thumb-1797809867.jpg",
       "pinned": false,
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/zhao-lusi-1.tendies",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zhao-lusi-1.tendies",
       "downloads": 0,
       "device": "iphone",
       "id": "zhao-lusi-1",
@@ -1558,7 +1558,7 @@
       "downloads": 0,
       "title": "蜡笔小新 iPad",
       "id": "crayon-shinchan-ipad",
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/crayon-shinchan-ipad.tendies",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/crayon-shinchan-ipad.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/crayon-shinchan-ipad-thumb.jpg",
       "device": "ipad",
       "pinned": false
