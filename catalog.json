@@ -4,12 +4,9 @@
     {
       "id": "wp-my9aqels",
       "title": "符文女孩",
-      "package": "https://hk.zytendies.cc.cd/wallpapers2/wp-my9aqels.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/wp-my9aqels.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
-      "thumbnail": "https://hk.zytendies.cc.cd/gh/zylovehh/win97-catalog@main/wallpapers/wp-my9aqels-thumb.jpg",
-      "preview": "https://hk.zytendies.cc.cd/gh/zylovehh/win97-catalog@main/wallpapers/wp-my9aqels-preview.mp4",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my9aqels.tendies",
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my9aqels-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my9aqels-preview.mp4",
       "tags": [
         "人物"
       ],
@@ -21,12 +18,9 @@
     {
       "id": "wp-my98861o",
       "title": "天线宝宝",
-      "package": "https://hk.zytendies.cc.cd/wallpapers2/wp-my98861o.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/wp-my98861o.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
-      "thumbnail": "https://hk.zytendies.cc.cd/gh/zylovehh/win97-catalog@main/wallpapers/wp-my98861o-thumb.jpg",
-      "preview": "https://hk.zytendies.cc.cd/gh/zylovehh/win97-catalog@main/wallpapers/wp-my98861o-preview.mp4",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my98861o.tendies",
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my98861o-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my98861o-preview.mp4",
       "tags": [
         "其他"
       ],
@@ -38,12 +32,9 @@
     {
       "id": "wp-my983itq",
       "title": "水冰月，",
-      "package": "https://hk.zytendies.cc.cd/wallpapers2/wp-my983itq.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/wp-my983itq.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
-      "thumbnail": "https://hk.zytendies.cc.cd/gh/zylovehh/win97-catalog@main/wallpapers/wp-my983itq-thumb.jpg",
-      "preview": "https://hk.zytendies.cc.cd/gh/zylovehh/win97-catalog@main/wallpapers/wp-my983itq-preview.mp4",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my983itq.tendies",
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my983itq-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my983itq-preview.mp4",
       "tags": [
         "其他"
       ],
@@ -54,9 +45,6 @@
     },
     {
       "id": "spiderman-morph",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/spiderman-morph.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "title": "蜘蛛侠变迈尔斯",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spiderman-morph-preview.mp4",
       "downloads": 0,
@@ -71,11 +59,8 @@
     {
       "device": "iphone",
       "pinned": false,
-      "keyVersion": 2,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my64smgm-thumb.jpg",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/wp-my64smgm.tendies",
       "downloads": 0,
-      "enc2": "BIZHIXIA2",
       "createdAt": 1798393071.337,
       "id": "wp-my64smgm",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my64smgm.tendies",
@@ -87,11 +72,8 @@
     },
     {
       "id": "1",
-      "keyVersion": 2,
       "title": "小丑 1",
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/1-thumb.jpg",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/1.tendies",
       "pinned": false,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/1.tendies",
       "downloads": 0,
@@ -107,15 +89,12 @@
         "其他"
       ],
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/wp-my500inn.tendies",
       "id": "wp-my500inn",
       "pinned": false,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my500inn-preview.mp4",
       "createdAt": 1798324579.326,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wp-my500inn-thumb.jpg",
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/wp-my500inn.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "device": "iphone",
       "title": "小丑"
     },
@@ -124,25 +103,20 @@
       "uuid": "EC6FAF22-1BC1-43F2-8E26-39CC9E60F829",
       "id": "o-i-e-e",
       "downloads": 0,
-      "keyVersion": 2,
       "device": "iphone",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/o-i-e-e.tendies",
       "tags": [
         "动漫"
       ],
       "title": "五条悟粉",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/o-i-e-e.tendies",
       "createdAt": 1798305433.434916,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/o-i-e-e-preview.mp4",
-      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/o-i-e-e-thumb.jpg",
-      "enc2": "BIZHIXIA2"
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/o-i-e-e-thumb.jpg"
     },
     {
       "id": "spider-man",
       "title": "蜘蛛侠",
-      "keyVersion": 2,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spider-man-preview.mp4",
-      "enc2": "BIZHIXIA2",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spider-man.tendies",
       "downloads": 0,
       "pinned": false,
@@ -150,8 +124,7 @@
         "动漫"
       ],
       "device": "iphone",
-      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spider-man-thumb.jpg",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/spider-man.tendies"
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spider-man-thumb.jpg"
     },
     {
       "tags": [
@@ -159,12 +132,9 @@
       ],
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/huayan-train-ipad-preview.mp4",
       "downloads": 0,
-      "keyVersion": 2,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/huayan-train-ipad-thumb.jpg",
       "pinned": false,
       "device": "ipad",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/huayan-train-ipad.tendies",
-      "enc2": "BIZHIXIA2",
       "id": "huayan-train-ipad",
       "title": "花烟火车",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/huayan-train-ipad.tendies"
@@ -175,55 +145,43 @@
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/luoxue-christmas-preview.mp4",
       "pinned": false,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/luoxue-christmas.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/luoxue-christmas.tendies",
       "downloads": 0,
       "device": "iphone",
       "id": "luoxue-christmas",
-      "enc2": "BIZHIXIA2",
       "tags": [
         "风景"
-      ],
-      "keyVersion": 2
+      ]
     },
     {
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/colossal-titan.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/colossal-titan.tendies",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/colossal-titan-preview.mp4",
       "device": "iphone",
       "title": "超大型巨人",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/colossal-titan-thumb.jpg",
       "downloads": 0,
-      "enc2": "BIZHIXIA2",
       "pinned": false,
       "id": "colossal-titan",
       "tags": [
         "动漫"
-      ],
-      "keyVersion": 2
+      ]
     },
     {
-      "keyVersion": 2,
       "downloads": 0,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gothic-thumb.jpg",
       "id": "gothic",
       "tags": [
         "人物"
       ],
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/gothic.tendies",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gothic-preview.mp4",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gothic.tendies",
       "pinned": false,
       "title": "哥特",
-      "device": "iphone",
-      "enc2": "BIZHIXIA2"
+      "device": "iphone"
     },
     {
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/baizi.tendies",
-      "keyVersion": 2,
       "id": "baizi",
-      "enc2": "BIZHIXIA2",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/baizi-preview-noshell-20261222.mp4",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/baizi.tendies",
       "pinned": false,
       "tags": [
         "动漫"
@@ -241,11 +199,8 @@
         "风景"
       ],
       "title": "看石穿海",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "downloads": 0,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/kanshi-chuanhai-preview-noshell-20261222.mp4",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/kanshi-chuanhai.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/kanshi-chuanhai-thumb.jpg",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/kanshi-chuanhai.tendies"
     },
@@ -256,14 +211,11 @@
       ],
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/blue-angel-thumb.jpg",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/blue-angel-preview-noshell-20261222.mp4",
-      "enc2": "BIZHIXIA2",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/blue-angel.tendies",
       "pinned": false,
       "downloads": 0,
       "id": "blue-angel",
       "device": "iphone",
-      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/blue-angel.tendies",
-      "keyVersion": 2
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/blue-angel.tendies"
     },
     {
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/autumn-hills.tendies",
@@ -272,9 +224,6 @@
       "id": "autumn-hills",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/autumn-hills-preview-noshell-20261222.mp4",
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/autumn-hills.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "title": "秋日山丘",
       "tags": [
         "风景"
@@ -282,14 +231,11 @@
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/autumn-hills-thumb.jpg"
     },
     {
-      "keyVersion": 2,
       "id": "cute-dog",
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/cute-dog.tendies",
       "tags": [
         "其他"
       ],
-      "enc2": "BIZHIXIA2",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cute-dog-preview-noshell-20261222.mp4",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cute-dog.tendies",
       "pinned": false,
@@ -301,7 +247,6 @@
       "id": "star-tree",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/star-tree-thumb.jpg",
       "title": "星落成树",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/star-tree.tendies",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/star-tree-preview-noshell-20261222.mp4",
       "downloads": 0,
       "device": "iphone",
@@ -309,15 +254,11 @@
       "tags": [
         "简约"
       ],
-      "keyVersion": 2,
-      "pinned": false,
-      "enc2": "BIZHIXIA2"
+      "pinned": false
     },
     {
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/xuehai-yinhang.tendies",
       "pinned": false,
-      "keyVersion": 2,
       "tags": [
         "风景"
       ],
@@ -325,14 +266,11 @@
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/xuehai-yinhang-preview-noshell-20261222.mp4",
       "id": "xuehai-yinhang",
       "title": "雪海引航",
-      "enc2": "BIZHIXIA2",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/xuehai-yinhang.tendies",
       "downloads": 0
     },
     {
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/share-fries-thumb.jpg",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/share-fries.tendies",
-      "keyVersion": 2,
       "id": "share-fries",
       "pinned": false,
       "title": "薯条分你一半",
@@ -342,33 +280,26 @@
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/share-fries-preview-noshell-20261222.mp4",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/share-fries.tendies",
       "downloads": 0,
-      "device": "iphone",
-      "enc2": "BIZHIXIA2"
+      "device": "iphone"
     },
     {
-      "keyVersion": 2,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/minecraft-chicken-thumb.jpg",
       "tags": [
         "游戏"
       ],
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/minecraft-chicken-preview-noshell-20261222.mp4",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/minecraft-chicken.tendies",
       "title": "我的世界小鸡",
       "id": "minecraft-chicken",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/minecraft-chicken.tendies",
       "downloads": 0
     },
     {
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/apollo-thumb.jpg",
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/native-15.tendies",
-      "enc2": "BIZHIXIA2",
       "title": "阿波罗",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/native-15.tendies",
       "device": "iphone",
-      "keyVersion": 2,
       "tags": [
         "苹果"
       ],
@@ -382,20 +313,16 @@
       "tags": [
         "苹果"
       ],
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/native-18pro.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-18pro-thumb.jpg",
       "pinned": false,
       "downloads": 0,
       "id": "native-18pro",
       "device": "iphone",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-18pro.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-18pro-preview.mp4"
     },
     {
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-17pro-preview.mp4",
-      "enc2": "BIZHIXIA2",
       "tags": [
         "苹果"
       ],
@@ -404,14 +331,10 @@
       "title": "原生 17pro",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-17pro-thumb.jpg",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/native-17pro.tendies",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-17pro.tendies",
-      "keyVersion": 2,
       "id": "native-17pro"
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/CITY.tendies",
-      "keyVersion": 2,
       "tags": [
         "风景"
       ],
@@ -422,7 +345,6 @@
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/CITY.tendies",
       "downloads": 0,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/CITY-preview-1797805510.mp4",
-      "enc2": "BIZHIXIA2",
       "pinned": false
     },
     {
@@ -433,19 +355,14 @@
       "device": "iphone",
       "pinned": false,
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/native-16.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-16-thumb.jpg",
-      "enc2": "BIZHIXIA2",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-16-preview.mp4",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-16.tendies",
-      "keyVersion": 2,
       "id": "native-16"
     },
     {
       "title": "原生 16pro",
       "id": "native-14pro",
-      "keyVersion": 2,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/native-16pro-pkg.tendies",
       "tags": [
         "苹果"
       ],
@@ -453,7 +370,6 @@
       "pinned": false,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-14pro-thumb.jpg",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-16pro-pkg.tendies",
-      "enc2": "BIZHIXIA2",
       "downloads": 0,
       "device": "iphone"
     },
@@ -461,22 +377,17 @@
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/iPhone15Pro-Titanium-Black-preview-1797807333.mp4",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/iPhone15Pro-Titanium-Black.tendies",
       "device": "iphone",
-      "keyVersion": 2,
       "downloads": 0,
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/iPhone15Pro-Titanium-Black.tendies",
       "id": "iPhone15Pro-Titanium-Black",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/iPhone15Pro-Titanium-Black-thumb-1797807391.jpg",
       "title": "原生 15pro",
       "tags": [
         "动漫"
-      ],
-      "enc2": "BIZHIXIA2"
+      ]
     },
     {
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/native-14pro-pkg.tendies",
-      "enc2": "BIZHIXIA2",
       "title": "原生 14pro",
       "device": "iphone",
       "id": "native-14pro2",
@@ -484,7 +395,6 @@
         "苹果"
       ],
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-14pro-preview2.mp4",
-      "keyVersion": 2,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-14pro-pkg.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-14pro-thumb2.jpg",
       "pinned": false
@@ -493,10 +403,7 @@
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-se3-preview.mp4",
       "id": "native-se3",
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/native-se3.tendies",
-      "keyVersion": 2,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-se3.tendies",
-      "enc2": "BIZHIXIA2",
       "title": "原生 SE3",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-se3-thumb.jpg",
       "tags": [
@@ -506,7 +413,6 @@
       "downloads": 0
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/native-air.tendies",
       "title": "原生 Air",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-air.tendies",
       "tags": [
@@ -514,19 +420,14 @@
       ],
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-air-thumb.jpg",
       "device": "iphone",
-      "keyVersion": 2,
       "pinned": false,
-      "enc2": "BIZHIXIA2",
       "id": "native-air",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/native-air-preview.mp4",
       "downloads": 0
     },
     {
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/takanashi-rikka-1797812400.tendies",
       "title": "小鸟游六花",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "tags": [
         "动漫"
       ],
@@ -542,11 +443,8 @@
       "downloads": 0,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/xuanmao.tendies",
       "pinned": false,
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/xuanmao-preview-1797798634.mp4",
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/xuanmao.tendies",
       "id": "xuanmao",
       "tags": [
         "动漫"
@@ -554,7 +452,6 @@
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/xuanmao-preview-1797798634.mp4"
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/underwater-coral-reef.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/underwater-coral-reef-thumb.jpg",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/underwater-coral-reef-preview.mp4",
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/underwater-coral-reef.tendies",
@@ -565,17 +462,13 @@
       "tags": [
         "风景"
       ],
-      "device": "iphone",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2
+      "device": "iphone"
     },
     {
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spidey-night-nyc.tendies",
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/spidey-night-nyc.tendies",
       "downloads": 0,
       "title": "蜘蛛侠·夜巡都市",
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spidey-night-nyc-thumb.jpg",
       "pinned": false,
       "tags": [
@@ -583,18 +476,14 @@
       ],
       "uuid": "25600657-5705-4A34-8FC3-82D97FC0BD24",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spidey-night-nyc-preview.mp4",
-      "id": "spidey-night-nyc",
-      "keyVersion": 2
+      "id": "spidey-night-nyc"
     },
     {
       "id": "火影四代目",
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/naruto-yondaime-thumb.jpg",
       "pinned": false,
       "device": "iphone",
-      "keyVersion": 2,
       "title": "火影忍者",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/%E7%81%AB%E5%BD%B1%E5%9B%9B%E4%BB%A3%E7%9B%AE.tendies",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E7%81%AB%E5%BD%B1%E5%9B%9B%E4%BB%A3%E7%9B%AE.tendies",
       "tags": [
         "动漫"
@@ -603,35 +492,29 @@
       "downloads": 0
     },
     {
-      "keyVersion": 2,
       "title": "长腿美女",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E9%95%BF%E8%85%BF.tendies",
       "tags": [
         "人物"
       ],
-      "enc2": "BIZHIXIA2",
       "device": "iphone",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/changtui-preview-1796907734.mp4",
       "pinned": false,
       "id": "长腿",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/changtui-preview-1796907734.mp4",
       "uuid": "09E9B685-7456-4856-9C10-47DF26B76C33",
-      "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/%E9%95%BF%E8%85%BF.tendies"
+      "downloads": 0
     },
     {
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/meiyuntuisan-preview-1796842335.mp4",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/%E9%9C%89%E8%BF%90%E9%80%80%E6%95%A3.tendies",
       "id": "霉运退散",
       "title": "霉运退散",
-      "enc2": "BIZHIXIA2",
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/%E9%9C%89%E8%BF%90%E9%80%80%E6%95%A3.tendies",
       "tags": [
         "人物"
       ],
       "downloads": 0,
-      "keyVersion": 2,
       "uuid": "D3206E7A-E57E-4120-BCD2-EADB94938141",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/meiyuntuisan-preview-1796842335.mp4",
       "device": "iphone"
@@ -640,7 +523,6 @@
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Gojo-thumb.jpg",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Gojo.tendies",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Gojo-preview.mov",
-      "enc2": "BIZHIXIA2",
       "id": "Gojo",
       "device": "iphone",
       "title": "五条悟",
@@ -648,15 +530,11 @@
       "tags": [
         "动漫"
       ],
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Gojo.tendies",
-      "keyVersion": 2,
       "downloads": 0
     },
     {
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spiderman-ipad-preview.mp4",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spiderman-ipad.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "downloads": 0,
       "title": "蜘蛛侠 iPad",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spiderman-ipad-thumb.jpg",
@@ -666,15 +544,13 @@
       "uuid": "FA7B2B48-25D5-4E4B-9200-A4F5709BC7AE",
       "device": "ipad",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/spiderman-ipad.tendies",
       "id": "spiderman-ipad"
     },
     {
       "title": "枯柳花开",
       "device": "iphone",
       "pinned": false,
-      "thumbnail": "https://hk.zytendies.cc.cd/gh/zylovehh/win97-catalog@main/wallpapers/枯柳花开-9138-thumb-1798553276.jpg",
-      "keyVersion": 2,
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/枯柳花开-9138-thumb-1798553276.jpg",
       "downloads": 0,
       "uuid": "A726FA60-E844-4171-B6FC-6CE5F5915F70",
       "tags": [
@@ -682,9 +558,7 @@
       ],
       "id": "枯柳花开-9138",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E6%9E%AF%E6%9F%B3%E8%8A%B1%E5%BC%80-9138.tendies",
-      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E6%9E%AF%E6%9F%B3%E8%8A%B1%E5%BC%80-9138-preview-1796156799.mp4",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/%E6%9E%AF%E6%9F%B3%E8%8A%B1%E5%BC%80-9138.tendies",
-      "enc2": "BIZHIXIA2"
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E6%9E%AF%E6%9F%B3%E8%8A%B1%E5%BC%80-9138-preview-1796156799.mp4"
     },
     {
       "tags": [
@@ -694,11 +568,8 @@
       "downloads": 0,
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/cat-3105-deep.tendies",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/cat-3105-deep.tendies",
       "id": "猫咪_3105_深",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E7%8C%AB%E5%92%AA_3105_%E6%B7%B1-preview.mov",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "device": "iphone",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cat-3105-deep-thumb.jpg"
     },
@@ -711,9 +582,6 @@
       ],
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/crown-thumb.jpg",
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/%E7%BB%99%E7%9A%87%E5%86%A0.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "pinned": false,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E7%BB%99%E7%9A%87%E5%86%A0.tendies",
       "title": "给皇冠"
@@ -724,15 +592,12 @@
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E5%9B%9B%E5%AD%A3%E5%8F%8C%E6%A8%A1%E5%BC%8F-preview.mov",
       "pinned": false,
       "downloads": 0,
-      "enc2": "BIZHIXIA2",
       "device": "iphone",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E5%9B%9B%E5%AD%A3%E5%8F%8C%E6%A8%A1%E5%BC%8F.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/%E5%9B%9B%E5%AD%A3%E5%8F%8C%E6%A8%A1%E5%BC%8F.tendies",
       "title": "四季深浅版",
       "tags": [
         "风景"
-      ],
-      "keyVersion": 2
+      ]
     },
     {
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E5%85%B3%E7%BE%BD-preview-1796072920.mp4",
@@ -740,15 +605,12 @@
       "device": "iphone",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E5%85%B3%E7%BE%BD.tendies",
       "pinned": false,
-      "enc2": "BIZHIXIA2",
       "tags": [
         "人物"
       ],
       "uuid": "49BEFB01-EBE5-4FEE-8C79-503C41940F20",
       "downloads": 0,
       "id": "关羽",
-      "keyVersion": 2,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/%E5%85%B3%E7%BE%BD.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/guanyu-thumb.jpg"
     },
     {
@@ -763,15 +625,11 @@
       "downloads": 0,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wujita.tendies",
       "id": "wujita",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/wujita.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wujita-thumb.jpg"
     },
     {
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E5%85%B3%E4%BA%8C%E7%88%B7.tendies",
       "device": "iphone",
-      "keyVersion": 2,
       "id": "关二爷",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E5%85%B3%E4%BA%8C%E7%88%B7-preview-1795821795.mp4",
       "title": "关二爷",
@@ -780,13 +638,10 @@
       ],
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/guanerye-thumb.jpg",
       "pinned": false,
-      "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/%E5%85%B3%E4%BA%8C%E7%88%B7.tendies",
-      "enc2": "BIZHIXIA2"
+      "downloads": 0
     },
     {
       "id": "lin-chuxue",
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/lin-chuxue-thumb.jpg",
       "title": "林初雪",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/lin-chuxue.tendies",
@@ -796,36 +651,28 @@
         "人物"
       ],
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/lin-chuxue-preview.mp4",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/lin-chuxue.tendies",
-      "device": "iphone",
-      "keyVersion": 2
+      "device": "iphone"
     },
     {
-      "keyVersion": 2,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E5%85%B0%E5%8F%B6%E8%8A%B1%E5%BC%80.tendies",
       "title": "兰叶花开",
       "device": "iphone",
       "pinned": false,
-      "enc2": "BIZHIXIA2",
       "tags": [
         "风景"
       ],
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/orchid-thumb.jpg",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E5%85%B0%E5%8F%B6%E8%8A%B1%E5%BC%80-preview.mp4",
       "id": "兰叶花开",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/%E5%85%B0%E5%8F%B6%E8%8A%B1%E5%BC%80.tendies",
       "downloads": 0
     },
     {
-      "keyVersion": 2,
       "tags": [
         "动漫"
       ],
       "downloads": 0,
       "pinned": false,
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/bikini-bottom-opening.tendies",
-      "enc2": "BIZHIXIA2",
       "id": "bikini-bottom-opening",
       "title": "比奇堡开箱",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/bikini-bottom-opening-preview.mp4",
@@ -842,14 +689,10 @@
       ],
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/ayanami-rei.tendies",
       "downloads": 0,
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/ayanami-rei.tendies",
       "pinned": false,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/ayanami-rei-thumb.jpg"
     },
     {
-      "keyVersion": 2,
       "device": "iphone",
       "pinned": false,
       "id": "tengyin-jianqing",
@@ -857,12 +700,10 @@
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/tengyin-jianqing-thumb.jpg",
       "downloads": 0,
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/tengyin-jianqing.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/tengyin-jianqing.tendies",
       "title": "藤阴见晴",
       "tags": [
         "风景"
-      ],
-      "enc2": "BIZHIXIA2"
+      ]
     },
     {
       "tags": [
@@ -871,13 +712,10 @@
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/silver-wing-night-thumb.jpg",
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/silver-wing-night.tendies",
       "pinned": false,
-      "keyVersion": 2,
       "downloads": 0,
       "title": "银翼夜启",
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/silver-wing-night.tendies",
       "id": "silver-wing-night",
-      "enc2": "BIZHIXIA2",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/silver-wing-night-preview.mp4"
     },
     {
@@ -888,10 +726,7 @@
       ],
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E5%8F%8C%E5%B8%9D%E4%B9%8B%E6%88%98-preview-1795392476.mp4",
       "pinned": false,
-      "enc2": "BIZHIXIA2",
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/%E5%8F%8C%E5%B8%9D%E4%B9%8B%E6%88%98.tendies",
-      "keyVersion": 2,
       "device": "iphone",
       "id": "双帝之战",
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/%E5%8F%8C%E5%B8%9D%E4%B9%8B%E6%88%98.tendies"
@@ -904,18 +739,13 @@
       ],
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/jojo-1k-preview.mp4",
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/JOJO18-1K%E5%88%86%E8%BE%A8%E7%8E%87_%E6%89%8B%E6%9C%BA%E4%B8%8D%E8%A1%8C%E9%80%891K_.tendies",
       "id": "JOJO18-1K分辨率_手机不行选1K_",
       "pinned": false,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/jojo-1k-thumb.jpg",
-      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/JOJO18-1K%E5%88%86%E8%BE%A8%E7%8E%87_%E6%89%8B%E6%9C%BA%E4%B8%8D%E8%A1%8C%E9%80%891K_.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2
+      "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/JOJO18-1K%E5%88%86%E8%BE%A8%E7%8E%87_%E6%89%8B%E6%9C%BA%E4%B8%8D%E8%A1%8C%E9%80%891K_.tendies"
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/%E7%81%B0%E5%A4%A9%E4%BD%BF.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gray-angel-thumb.jpg",
-      "enc2": "BIZHIXIA2",
       "pinned": false,
       "title": "灰天使",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E7%81%B0%E5%A4%A9%E4%BD%BF-preview.mov",
@@ -925,7 +755,6 @@
       "tags": [
         "人物"
       ],
-      "keyVersion": 2,
       "id": "灰天使"
     },
     {
@@ -938,15 +767,10 @@
       "device": "iphone",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wallive-depth-thumb.jpg",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wallive-depth.tendies",
-      "keyVersion": 2,
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/wallive-depth.tendies",
-      "enc2": "BIZHIXIA2",
       "id": "wallive-depth"
     },
     {
-      "keyVersion": 2,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/cloud-frog-1.tendies",
       "title": "云端奶蛙 1",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cloud-frog-1-preview.mp4",
       "device": "iphone",
@@ -957,13 +781,10 @@
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cloud-frog-1.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cloud-frog-1-thumb.jpg",
       "pinned": false,
-      "downloads": 0,
-      "enc2": "BIZHIXIA2"
+      "downloads": 0
     },
     {
       "title": "五只狗子",
-      "keyVersion": 2,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/five-dogs.tendies",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/five-dogs-preview.mp4",
       "id": "five-dogs",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/five-dogs-thumb.jpg",
@@ -973,7 +794,6 @@
       ],
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/five-dogs.tendies",
       "downloads": 0,
-      "enc2": "BIZHIXIA2",
       "pinned": false
     },
     {
@@ -982,14 +802,11 @@
       "id": "buddha-demon",
       "title": "佛与魔",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/buddha-demon.tendies",
-      "enc2": "BIZHIXIA2",
       "tags": [
         "动漫"
       ],
       "device": "iphone",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/buddha-demon-preview.mov",
-      "keyVersion": 2,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/buddha-demon-thumb.jpg"
     },
     {
@@ -997,27 +814,21 @@
       "downloads": 0,
       "id": "zootopia-heart",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-heart.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/zootopia-heart.tendies",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-heart-preview.mp4",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-heart-thumb.jpg",
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "title": "动物城比心",
       "tags": [
         "动漫"
-      ],
-      "keyVersion": 2
+      ]
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/alucard.tendies",
       "title": "阿卡多",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/alucard-preview.mp4",
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/alucard-thumb.jpg",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/alucard.tendies",
       "downloads": 0,
-      "keyVersion": 2,
       "id": "alucard",
       "tags": [
         "动漫"
@@ -1025,12 +836,9 @@
       "pinned": false
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/wang-lin.tendies",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wang-lin.tendies",
-      "enc2": "BIZHIXIA2",
       "title": "王林",
       "downloads": 0,
-      "keyVersion": 2,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wang-lin-preview.mp4",
       "device": "iphone",
       "id": "wang-lin",
@@ -1044,24 +852,18 @@
       "id": "zhang-linghe",
       "title": "张凌赫",
       "pinned": false,
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/zhang-linghe.tendies",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zhang-linghe-preview.mp4",
       "downloads": 0,
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/zhang-linghe.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zhang-linghe-thumb.jpg",
       "tags": [
         "人物"
       ]
     },
     {
-      "enc2": "BIZHIXIA2",
       "device": "iphone",
       "title": "四季倒影",
-      "keyVersion": 2,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/four-seasons-reflection.tendies",
       "tags": [
         "风景"
       ],
@@ -1073,10 +875,8 @@
       "downloads": 0
     },
     {
-      "enc2": "BIZHIXIA2",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/makima-preview.mp4",
       "downloads": 0,
-      "keyVersion": 2,
       "title": "玛奇玛",
       "device": "iphone",
       "id": "makima",
@@ -1085,8 +885,7 @@
       ],
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/makima-thumb.jpg",
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/makima.tendies",
-      "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/makima.tendies"
+      "pinned": false
     },
     {
       "id": "emperor-court",
@@ -1097,25 +896,19 @@
       "tags": [
         "人物"
       ],
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/emperor-court-thumb.jpg",
-      "keyVersion": 2,
       "pinned": false,
-      "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/emperor-court.tendies"
+      "device": "iphone"
     },
     {
       "title": "动物城总动员",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-cast-preview.mp4",
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/zootopia-cast.tendies",
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-cast-thumb.jpg",
       "tags": [
         "动漫"
       ],
       "pinned": false,
-      "keyVersion": 2,
       "id": "zootopia-cast",
       "device": "iphone",
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/zootopia-cast.tendies"
@@ -1130,34 +923,25 @@
       "title": "林初雪 3",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/lin-chuxue-3-preview.mp4",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/lin-chuxue-3.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/lin-chuxue-3.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "downloads": 0,
       "device": "iphone"
     },
     {
       "title": "路虎",
       "downloads": 0,
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/land-rover-defender-thumb.jpg",
       "id": "land-rover-defender",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/land-rover-defender.tendies",
       "device": "iphone",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/land-rover-defender-preview.mp4",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/land-rover-defender.tendies",
-      "keyVersion": 2,
       "tags": [
         "其他"
       ],
       "pinned": false
     },
     {
-      "keyVersion": 2,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/lin-chuxue-1.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/lin-chuxue-1.tendies",
       "pinned": false,
-      "enc2": "BIZHIXIA2",
       "id": "lin-chuxue-1",
       "title": "林初雪 1",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/lin-chuxue-1-preview.mp4",
@@ -1170,13 +954,10 @@
     },
     {
       "downloads": 0,
-      "keyVersion": 2,
-      "enc2": "BIZHIXIA2",
       "pinned": false,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/night-alley.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/night-alley-thumb.jpg",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/night-alley-preview.mp4",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/night-alley.tendies",
       "tags": [
         "风景"
       ],
@@ -1185,30 +966,24 @@
       "device": "iphone"
     },
     {
-      "enc2": "BIZHIXIA2",
       "id": "wang-lin-1",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wang-lin-1-thumb.jpg",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wang-lin-1-preview.mp4",
       "downloads": 0,
-      "keyVersion": 2,
       "title": "王林 1",
       "tags": [
         "人物"
       ],
       "pinned": false,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wang-lin-1.tendies",
-      "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/wang-lin-1.tendies"
+      "device": "iphone"
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/apple-tree.tendies",
       "tags": [
         "风景"
       ],
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/apple-tree-preview.mp4",
       "pinned": false,
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/apple-tree-thumb.jpg",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/apple-tree.tendies",
       "device": "iphone",
@@ -1219,28 +994,22 @@
     {
       "title": "湖岸四季",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/lakeside-seasons.tendies",
-      "keyVersion": 2,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/lakeside-seasons-preview.mp4",
       "downloads": 0,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/lakeside-seasons-thumb.jpg",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/lakeside-seasons.tendies",
       "tags": [
         "风景"
       ],
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "id": "lakeside-seasons"
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/zhan-shen.tendies",
       "pinned": false,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zhan-shen-thumb.jpg",
       "downloads": 0,
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "id": "zhan-shen",
-      "keyVersion": 2,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zhan-shen-preview.mp4",
       "title": "斩神",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zhan-shen.tendies",
@@ -1250,13 +1019,10 @@
     },
     {
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/kobe.tendies",
-      "enc2": "BIZHIXIA2",
       "id": "kobe",
       "device": "iphone",
-      "keyVersion": 2,
       "title": "科比",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/kobe.tendies",
       "downloads": 0,
       "tags": [
         "人物"
@@ -1275,15 +1041,10 @@
       "id": "erlangshen",
       "device": "iphone",
       "title": "二郎神",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/erlangshen.tendies",
-      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/erlangshen-preview.mp4",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/erlangshen-preview.mp4"
     },
     {
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/kurumi-tokisaki-thumb.jpg",
-      "keyVersion": 2,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/kurumi-tokisaki.tendies",
       "pinned": false,
       "device": "iphone",
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/kurumi-tokisaki.tendies",
@@ -1292,7 +1053,6 @@
       ],
       "downloads": 0,
       "title": "时崎狂三",
-      "enc2": "BIZHIXIA2",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/kurumi-tokisaki-preview.mp4",
       "id": "kurumi-tokisaki"
     },
@@ -1307,10 +1067,7 @@
       "pinned": false,
       "downloads": 0,
       "device": "iphone",
-      "title": "流川枫",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/rukawa-kaede.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2
+      "title": "流川枫"
     },
     {
       "tags": [
@@ -1321,9 +1078,6 @@
       "downloads": 0,
       "device": "iphone",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gojo-369-preview.mp4",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/gojo-369.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "title": "五条悟 369",
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/gojo-369.tendies",
       "id": "gojo-369"
@@ -1337,12 +1091,9 @@
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zhao-lusi.tendies",
       "device": "iphone",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zhao-lusi-preview.mp4",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/zhao-lusi.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zhao-lusi-thumb.jpg",
-      "enc2": "BIZHIXIA2",
       "id": "zhao-lusi",
-      "pinned": false,
-      "keyVersion": 2
+      "pinned": false
     },
     {
       "tags": [
@@ -1350,13 +1101,10 @@
       ],
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-sunset-thumb.jpg",
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "pinned": false,
       "id": "zootopia-sunset",
       "title": "动物城夕阳",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/zootopia-sunset.tendies",
       "downloads": 0,
-      "keyVersion": 2,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-sunset-preview.mp4",
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/zootopia-sunset.tendies"
     },
@@ -1365,15 +1113,12 @@
       "pinned": false,
       "downloads": 0,
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/erlangshen-2.tendies",
       "id": "erlangshen-2",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/erlangshen-2-preview.mp4",
-      "enc2": "BIZHIXIA2",
       "tags": [
         "动漫"
       ],
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/erlangshen-2-thumb.jpg",
-      "keyVersion": 2,
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/erlangshen-2.tendies"
     },
     {
@@ -1387,15 +1132,10 @@
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/moon-1-preview.mp4",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/moon-1.tendies",
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/moon-1.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "title": "月亮 1"
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/gardenia.tendies",
       "id": "gardenia",
-      "enc2": "BIZHIXIA2",
       "title": "栀子花",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gardenia-thumb.jpg",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gardenia-preview.mp4",
@@ -1405,29 +1145,23 @@
         "风景"
       ],
       "pinned": false,
-      "downloads": 0,
-      "keyVersion": 2
+      "downloads": 0
     },
     {
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/beauty-car-thumb.jpg",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/beauty-car.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/beauty-car.tendies",
       "tags": [
         "人物"
       ],
       "pinned": false,
       "id": "beauty-car",
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/beauty-car-preview.mp4",
-      "keyVersion": 2,
       "downloads": 0,
       "title": "美女和车"
     },
     {
       "title": "四时入画",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/four-seasons-painting.tendies",
       "id": "four-seasons-painting",
       "pinned": false,
@@ -1437,7 +1171,6 @@
       ],
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/four-seasons-painting-thumb.jpg",
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/four-seasons-painting.tendies",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/four-seasons-painting-preview.mp4"
     },
     {
@@ -1447,17 +1180,13 @@
         "风景"
       ],
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/four-seasons.tendies",
       "id": "four-seasons",
-      "enc2": "BIZHIXIA2",
       "device": "iphone",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/four-seasons-preview.mp4",
-      "keyVersion": 2,
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/four-seasons.tendies",
       "title": "春夏秋冬"
     },
     {
-      "keyVersion": 2,
       "id": "snoopy",
       "title": "史努比",
       "tags": [
@@ -1466,8 +1195,6 @@
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/snoopy-preview.mp4",
       "downloads": 0,
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/snoopy.tendies",
-      "enc2": "BIZHIXIA2",
       "pinned": false,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/snoopy-thumb.jpg",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/snoopy.tendies"
@@ -1481,11 +1208,8 @@
         "人物"
       ],
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/messi.tendies",
-      "keyVersion": 2,
       "title": "梅西",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/messi-thumb.jpg",
-      "enc2": "BIZHIXIA2",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/messi.tendies",
       "device": "iphone"
     },
     {
@@ -1495,19 +1219,15 @@
       "downloads": 0,
       "id": "sakura",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/sakura.tendies",
-      "enc2": "BIZHIXIA2",
       "pinned": false,
       "tags": [
         "风景"
       ],
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/sakura.tendies",
-      "keyVersion": 2,
       "title": "樱花"
     },
     {
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/moon-collage-preview-1797807695.mp4",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/moon-collage.tendies",
-      "enc2": "BIZHIXIA2",
       "downloads": 0,
       "id": "moon-collage",
       "tags": [
@@ -1515,23 +1235,18 @@
       ],
       "pinned": false,
       "title": "月亮",
-      "keyVersion": 2,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/moon-collage.tendies",
       "device": "iphone",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/moon-collage-preview-1797807695.mp4"
     },
     {
-      "enc2": "BIZHIXIA2",
       "downloads": 0,
       "title": "不良帅",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/bu-liang-shuai.tendies",
       "id": "bu-liang-shuai",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/bu-liang-shuai.tendies",
       "tags": [
         "动漫"
       ],
       "preview": "",
-      "keyVersion": 2,
       "device": "iphone",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/bu-liang-shuai-thumb.jpg",
       "pinned": false
@@ -1539,7 +1254,6 @@
     {
       "downloads": 0,
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/er-ha.tendies",
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/er-ha.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/er-ha-thumb-1797811589.jpg",
       "id": "er-ha",
@@ -1548,18 +1262,13 @@
       "tags": [
         "其他"
       ],
-      "keyVersion": 2,
-      "enc2": "BIZHIXIA2",
       "preview": ""
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/zootopia-glasses.tendies",
       "id": "zootopia-glasses",
       "downloads": 0,
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/zootopia-glasses.tendies",
       "device": "iphone",
-      "keyVersion": 2,
-      "enc2": "BIZHIXIA2",
       "preview": "",
       "title": "动物城眼镜",
       "pinned": false,
@@ -1570,7 +1279,6 @@
     },
     {
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/four-seasons-reflection-ipad-thumb.jpg",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/four-seasons-reflection-ipad-810x1080.tendies",
       "title": "四季倒影 iPad",
       "tags": [
         "风景"
@@ -1578,9 +1286,7 @@
       "preview": "",
       "pinned": false,
       "device": "ipad",
-      "enc2": "BIZHIXIA2",
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/four-seasons-reflection-ipad-810x1080.tendies",
-      "keyVersion": 2,
       "id": "four-seasons-reflection-ipad",
       "downloads": 0
     },
@@ -1589,23 +1295,18 @@
         "动漫"
       ],
       "preview": "",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/big-mouth-dragon.tendies",
-      "enc2": "BIZHIXIA2",
       "id": "big-mouth-dragon",
       "device": "iphone",
       "title": "大嘴龙",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/big-mouth-dragon.tendies",
       "pinned": false,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/big-mouth-dragon-thumb-1797811589.jpg",
-      "downloads": 0,
-      "keyVersion": 2
+      "downloads": 0
     },
     {
-      "keyVersion": 2,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/baby-prince.tendies",
       "pinned": false,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/baby-prince-thumb-1797811589.jpg",
-      "enc2": "BIZHIXIA2",
       "id": "baby-prince",
       "downloads": 0,
       "title": "奶娃王子",
@@ -1613,8 +1314,7 @@
         "动漫"
       ],
       "preview": "",
-      "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/baby-prince.tendies"
+      "device": "iphone"
     },
     {
       "title": "故宫",
@@ -1624,12 +1324,9 @@
         "风景"
       ],
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/forbidden-city.tendies",
       "device": "iphone",
       "preview": "",
       "pinned": false,
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/forbidden-city.tendies"
     },
     {
@@ -1640,25 +1337,19 @@
       "title": "旋转西瓜",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spinning-watermelon-thumb-1797811589.jpg",
       "downloads": 0,
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "preview": "",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spinning-watermelon.tendies",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/spinning-watermelon.tendies",
       "id": "spinning-watermelon"
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/morning-evening-mountains.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/morning-evening-mountains-thumb-1797810179.jpg",
-      "keyVersion": 2,
       "device": "iphone",
       "downloads": 0,
       "tags": [
         "风景"
       ],
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/morning-evening-mountains.tendies",
-      "enc2": "BIZHIXIA2",
       "id": "morning-evening-mountains",
       "title": "朝夕山野序",
       "pinned": false,
@@ -1668,28 +1359,22 @@
       "id": "lin-qian",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/lin-qian.tendies",
       "device": "iphone",
-      "keyVersion": 2,
       "pinned": false,
       "downloads": 0,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/lin-qian-thumb-1797810248.jpg",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/lin-qian-preview-1797810243.mp4",
-      "enc2": "BIZHIXIA2",
       "title": "林前",
       "tags": [
         "人物"
-      ],
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/lin-qian.tendies"
+      ]
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/hanamichi-sakuragi.tendies",
-      "keyVersion": 2,
       "title": "樱木花道",
       "tags": [
         "动漫"
       ],
       "device": "iphone",
       "pinned": false,
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/hanamichi-sakuragi-thumb-1797809994.jpg",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/hanamichi-sakuragi-preview-1797809989.mp4",
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/hanamichi-sakuragi.tendies",
@@ -1699,13 +1384,10 @@
     {
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/sailor-moon.tendies",
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/sailor-moon.tendies",
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/sailor-moon-thumb-1797810114.jpg",
       "title": "水冰月",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/sailor-moon-preview-1797810110.mp4",
       "id": "sailor-moon",
-      "keyVersion": 2,
       "tags": [
         "动漫"
       ],
@@ -1713,8 +1395,6 @@
       "device": "iphone"
     },
     {
-      "keyVersion": 2,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/sea-train.tendies",
       "id": "sea-train",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/sea-train.tendies",
       "downloads": 0,
@@ -1723,7 +1403,6 @@
       ],
       "device": "iphone",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/sea-train-thumb-1797810053.jpg",
-      "enc2": "BIZHIXIA2",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/sea-train-preview-1797810049.mp4",
       "title": "海上列车",
       "pinned": false
@@ -1736,23 +1415,17 @@
       "device": "ipad",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/sea-breeze-ningxia-ipad.tendies",
       "downloads": 0,
-      "enc2": "BIZHIXIA2",
       "title": "海风宁夏 iPad",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/sea-breeze-ningxia-ipad.tendies",
       "preview": "",
-      "keyVersion": 2,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/sea-breeze-ningxia-ipad-thumb.jpg",
       "id": "sea-breeze-ningxia-ipad"
     },
     {
       "preview": "",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "tags": [
         "动漫"
       ],
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/naruto-yondaime-thumb.jpg",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/naruto-yondaime.tendies",
       "pinned": false,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/naruto-yondaime.tendies",
       "downloads": 0,
@@ -1762,7 +1435,6 @@
     },
     {
       "title": "猫咪 3106",
-      "enc2": "BIZHIXIA2",
       "preview": "",
       "tags": [
         "动漫"
@@ -1770,11 +1442,9 @@
       "downloads": 0,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cat-3106.tendies",
       "id": "cat-3106",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/cat-3106.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cat-3106-thumb.jpg",
       "device": "iphone",
-      "pinned": false,
-      "keyVersion": 2
+      "pinned": false
     },
     {
       "device": "ipad",
@@ -1782,10 +1452,7 @@
       "downloads": 0,
       "title": "纭屿析居",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/yun-yu-xi-ju-preview.mp4",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/yun-yu-xi-ju.tendies",
-      "enc2": "BIZHIXIA2",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/yun-yu-xi-ju.tendies",
-      "keyVersion": 2,
       "id": "yun-yu-xi-ju",
       "tags": [
         "风景"
@@ -1802,11 +1469,8 @@
       "downloads": 0,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/luffy-gear5-thumb.jpg",
       "id": "luffy-gear5",
-      "enc2": "BIZHIXIA2",
       "preview": "",
-      "keyVersion": 2,
-      "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/luffy-gear5.tendies"
+      "device": "iphone"
     },
     {
       "preview": "",
@@ -1816,17 +1480,12 @@
       ],
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/bottle-baby-thumb-1797811589.jpg",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/bottle-baby.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/bottle-baby.tendies",
       "title": "酒瓶奶娃",
       "id": "bottle-baby",
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "downloads": 0
     },
     {
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/arona-ipad-preview.mp4",
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/arona-ipad.tendies",
       "id": "arona-ipad",
@@ -1837,8 +1496,7 @@
       "pinned": false,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/arona-ipad-thumb-1797811589.jpg",
       "device": "ipad",
-      "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/arona-ipad.tendies"
+      "downloads": 0
     },
     {
       "title": "露思 1",
@@ -1851,10 +1509,7 @@
       "tags": [
         "人物"
       ],
-      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zhao-lusi-1-preview-1797809863.mp4",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/zhao-lusi-1.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zhao-lusi-1-preview-1797809863.mp4"
     },
     {
       "id": "qiuri",
@@ -1866,19 +1521,13 @@
         "风景"
       ],
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/qiuri-thumb.jpg",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/qiuri.tendies",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/qiuri-preview.mp4",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "pinned": false
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/lin-chuxue-5.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/lin-chuxue-5-thumb.jpg",
       "pinned": false,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/lin-chuxue-5.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "id": "lin-chuxue-5",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/lin-chuxue-5-preview.mp4",
       "downloads": 0,
@@ -1889,8 +1538,6 @@
       "device": "iphone"
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/spider-man-2b.tendies",
-      "enc2": "BIZHIXIA2",
       "tags": [
         "动漫"
       ],
@@ -1899,7 +1546,6 @@
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spider-man-2b-preview.mp4",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spider-man-2b-thumb.jpg",
       "downloads": 0,
-      "keyVersion": 2,
       "title": "蜘蛛侠 2.",
       "pinned": false,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spider-man-2b.tendies"
@@ -1915,10 +1561,7 @@
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/crayon-shinchan-ipad.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/crayon-shinchan-ipad-thumb.jpg",
       "device": "ipad",
-      "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/crayon-shinchan-ipad.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2
+      "pinned": false
     },
     {
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/butterfly-girl.tendies",
@@ -1929,12 +1572,9 @@
       "pinned": false,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/butterfly-girl-thumb.jpg",
       "id": "butterfly-girl",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/butterfly-girl.tendies",
       "title": "蝴蝶少女",
       "device": "iphone",
-      "keyVersion": 2,
-      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/butterfly-girl-preview.mp4",
-      "enc2": "BIZHIXIA2"
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/butterfly-girl-preview.mp4"
     },
     {
       "downloads": 0,
@@ -1942,23 +1582,17 @@
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/seaside-tree.tendies",
       "title": "海边大树",
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/seaside-tree.tendies",
-      "enc2": "BIZHIXIA2",
       "tags": [
         "风景"
       ],
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/seaside-tree-thumb.jpg",
       "pinned": false,
-      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/seaside-tree-preview.mp4",
-      "keyVersion": 2
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/seaside-tree-preview.mp4"
     },
     {
       "pinned": false,
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "title": "比奇堡",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/bikini-bottom.tendies",
-      "keyVersion": 2,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/bikini-bottom.tendies",
       "tags": [
         "动漫"
@@ -1973,19 +1607,15 @@
       "pinned": false,
       "device": "iphone",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/yingfeng-huakai.tendies",
-      "keyVersion": 2,
       "title": "迎风花开",
       "tags": [
         "风景"
       ],
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/yingfeng-huakai.tendies",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/yingfeng-huakai-preview.mp4",
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/yingfeng-huakai-thumb.jpg"
     },
     {
-      "keyVersion": 2,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cristiano-ronaldo-1-preview.mp4",
       "downloads": 0,
       "title": "C 罗 1",
@@ -1995,33 +1625,25 @@
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cristiano-ronaldo-1.tendies",
       "pinned": false,
       "id": "cristiano-ronaldo-1",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/cristiano-ronaldo-1.tendies",
       "device": "iphone",
-      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cristiano-ronaldo-1-thumb.jpg",
-      "enc2": "BIZHIXIA2"
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cristiano-ronaldo-1-thumb.jpg"
     },
     {
       "downloads": 0,
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-peace-thumb.jpg",
       "title": "动物城比耶",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-peace-preview.mp4",
       "id": "zootopia-peace",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-peace.tendies",
-      "keyVersion": 2,
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/zootopia-peace.tendies",
       "tags": [
         "动漫"
       ]
     },
     {
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/fantasy-baby.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/fantasy-baby.tendies",
-      "enc2": "BIZHIXIA2",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/fantasy-baby-preview.mov",
-      "keyVersion": 2,
       "title": "幻想奶娃",
       "tags": [
         "动漫"
@@ -2036,24 +1658,19 @@
       "downloads": 0,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/hand-lily-preview.mp4",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/hand-lily.tendies",
       "title": "手与百合",
       "tags": [
         "风景"
       ],
-      "enc2": "BIZHIXIA2",
       "device": "iphone",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/hand-lily.tendies",
-      "keyVersion": 2,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/hand-lily-thumb-1797811589.jpg",
       "id": "hand-lily"
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/tom-cat.tendies",
       "tags": [
         "动漫"
       ],
-      "enc2": "BIZHIXIA2",
       "id": "tom-cat",
       "pinned": false,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/tom-cat.tendies",
@@ -2061,15 +1678,11 @@
       "title": "汤姆猫",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/tom-cat-preview.mp4",
       "downloads": 0,
-      "device": "iphone",
-      "keyVersion": 2
+      "device": "iphone"
     },
     {
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/haiyu-fish.tendies",
-      "enc2": "BIZHIXIA2",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/haiyu-fish.tendies",
-      "keyVersion": 2,
       "tags": [
         "风景"
       ],
@@ -2082,7 +1695,6 @@
     },
     {
       "pinned": false,
-      "keyVersion": 2,
       "device": "iphone",
       "downloads": 0,
       "id": "zootopia",
@@ -2092,18 +1704,13 @@
       ],
       "preview": "",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/zootopia.tendies",
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-thumb-1797811589.jpg"
     },
     {
       "id": "zootopia-01",
       "downloads": 0,
       "device": "iphone",
-      "keyVersion": 2,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-01-thumb-1797811589.jpg",
-      "enc2": "BIZHIXIA2",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/zootopia-01.tendies",
       "preview": "",
       "pinned": false,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/zootopia-01.tendies",
@@ -2117,12 +1724,9 @@
         "动漫"
       ],
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/luffy-thumb.jpg",
-      "enc2": "BIZHIXIA2",
       "pinned": false,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/luffy.tendies",
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/luffy.tendies",
-      "keyVersion": 2,
       "title": "草帽路飞",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/luffy-preview.mov",
       "downloads": 0,
@@ -2137,21 +1741,15 @@
       ],
       "device": "iphone",
       "id": "meadow-cat",
-      "keyVersion": 2,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/meadow-cat.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/meadow-cat-thumb-1797811589.jpg",
       "pinned": false,
-      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/meadow-cat.tendies",
-      "enc2": "BIZHIXIA2"
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/meadow-cat.tendies"
     },
     {
       "pinned": false,
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/rika.tendies",
       "title": "莉卡",
-      "enc2": "BIZHIXIA2",
       "downloads": 0,
-      "keyVersion": 2,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/rika-thumb.jpg",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/rika-preview.mov",
       "tags": [
@@ -2162,13 +1760,10 @@
     },
     {
       "title": "蓝天情侣 2",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/blue-sky-couple-2.tendies",
-      "enc2": "BIZHIXIA2",
       "tags": [
         "人物"
       ],
       "id": "blue-sky-couple-2",
-      "keyVersion": 2,
       "pinned": false,
       "device": "iphone",
       "downloads": 0,
@@ -2178,8 +1773,6 @@
     },
     {
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/blue-sky-couple-preview-1797810518.mp4",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/blue-sky-couple-thumb-1797810522.jpg",
       "pinned": false,
       "tags": [
@@ -2189,8 +1782,7 @@
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/blue-sky-couple.tendies",
       "downloads": 0,
       "device": "iphone",
-      "id": "blue-sky-couple",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/blue-sky-couple.tendies"
+      "id": "blue-sky-couple"
     },
     {
       "id": "blue-cube",
@@ -2199,11 +1791,8 @@
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/blue-cube-thumb-1797810807.jpg",
       "downloads": 0,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/blue-cube-preview-1797810803.mp4",
-      "enc2": "BIZHIXIA2",
       "title": "蓝色方块",
-      "keyVersion": 2,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/blue-cube.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/blue-cube.tendies",
       "tags": [
         "简约"
       ]
@@ -2213,15 +1802,12 @@
       "tags": [
         "动漫"
       ],
-      "keyVersion": 2,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/shinchan-2.tendies",
       "id": "shinchan-2",
       "downloads": 0,
       "title": "蜡笔小新 2",
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/shinchan-2-thumb-1797809931.jpg",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/shinchan-2.tendies",
       "pinned": false
     },
     {
@@ -2233,21 +1819,15 @@
       "downloads": 0,
       "device": "iphone",
       "title": "蜡笔小新 3",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/shinchan-3.tendies",
-      "preview": "https://hk.zytendies.cc.cd/gh/zylovehh/win97-catalog@main/wallpapers/shinchan-3-preview-1798553427.mp4",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/shinchan-3-preview-1798553427.mp4",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/shinchan-3.tendies",
-      "thumbnail": "https://hk.zytendies.cc.cd/gh/zylovehh/win97-catalog@main/wallpapers/shinchan-3-thumb-1798553442.jpg",
-      "keyVersion": 2,
-      "enc2": "BIZHIXIA2"
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/shinchan-3-thumb-1798553442.jpg"
     },
     {
       "downloads": 0,
-      "enc2": "BIZHIXIA2",
       "tags": [
         "动漫"
       ],
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/shinchan.tendies",
-      "keyVersion": 2,
       "title": "蜡笔小新",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/shinchan-thumb.jpg",
       "pinned": false,
@@ -2262,22 +1842,16 @@
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/super-baby-thumb-1797810888.jpg",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/super-baby.tendies",
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "tags": [
         "动漫"
       ],
       "title": "超人奶娃",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/super-baby-preview-1797810884.mp4",
-      "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/super-baby.tendies",
-      "keyVersion": 2
+      "pinned": false
     },
     {
       "downloads": 0,
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/wanted-baby.tendies",
-      "keyVersion": 2,
-      "enc2": "BIZHIXIA2",
       "id": "wanted-baby",
       "tags": [
         "动漫"
@@ -2292,10 +1866,7 @@
       "tags": [
         "人物"
       ],
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/chen-pingan-1.tendies",
-      "enc2": "BIZHIXIA2",
       "title": "陈平安 1",
-      "keyVersion": 2,
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/chen-pingan-1.tendies",
       "id": "chen-pingan-1",
       "pinned": false,
@@ -2313,26 +1884,20 @@
       "title": "陈平安",
       "pinned": false,
       "id": "chen-pingan",
-      "enc2": "BIZHIXIA2",
       "preview": "",
       "device": "iphone",
-      "keyVersion": 2,
-      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/chen-pingan-thumb.jpg",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/chen-pingan.tendies"
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/chen-pingan-thumb.jpg"
     },
     {
       "id": "trench-baby",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/trench-baby-thumb-1797811589.jpg",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/trench-baby.tendies",
       "pinned": false,
-      "keyVersion": 2,
       "tags": [
         "动漫"
       ],
       "downloads": 0,
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/trench-baby.tendies",
-      "enc2": "BIZHIXIA2",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/trench-baby-preview.mp4",
       "title": "风衣奶娃"
     },
@@ -2341,57 +1906,45 @@
         "动漫"
       ],
       "downloads": 0,
-      "enc2": "BIZHIXIA2",
       "id": "knight-princess-1",
       "title": "骑士与公主 1",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/knight-princess-1-preview.mp4",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/knight-princess-1.tendies",
       "pinned": false,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/knight-princess-1-thumb.jpg",
-      "device": "iphone",
-      "keyVersion": 2,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/knight-princess-1.tendies"
+      "device": "iphone"
     },
     {
       "title": "骑士与公主",
       "pinned": false,
-      "keyVersion": 2,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/knight-princess-preview.mp4",
       "downloads": 0,
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/knight-princess.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/knight-princess-thumb.jpg",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/knight-princess.tendies",
       "id": "knight-princess",
       "tags": [
         "动漫"
-      ],
-      "enc2": "BIZHIXIA2"
+      ]
     },
     {
       "title": "猫咪3105 浅",
       "tags": [
         "动漫"
       ],
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/cat-3105-light.tendies",
-      "enc2": "BIZHIXIA2",
       "pinned": false,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cat-3105-light-preview.mp4",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cat-3105-light.tendies",
       "id": "cat-3105-light",
       "downloads": 0,
-      "keyVersion": 2,
       "device": "iphone",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cat-3105-light-thumb.jpg"
     },
     {
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E7%AE%80%E5%8D%95%E7%82%B9.tendies",
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "title": "简单点",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/%E7%AE%80%E5%8D%95%E7%82%B9.tendies",
       "downloads": 0,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/jiandan-preview.mp4",
       "tags": [
@@ -2404,9 +1957,6 @@
       "downloads": 0,
       "device": "iphone",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/C_%E7%BD%97.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/C_%E7%BD%97.tendies",
-      "keyVersion": 2,
-      "enc2": "BIZHIXIA2",
       "title": "C 罗",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/C_%E7%BD%97-preview.mov",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/cristiano-thumb.jpg",
@@ -2420,13 +1970,10 @@
       "downloads": 0,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spider-man-2-thumb.jpg",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/spider-man-2.tendies",
-      "keyVersion": 2,
       "title": "蜘蛛侠 2",
       "id": "spider-man-2",
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/spider-man-2.tendies",
       "pinned": false,
-      "enc2": "BIZHIXIA2",
       "tags": [
         "动漫"
       ],
@@ -2436,7 +1983,6 @@
       "tags": [
         "风景"
       ],
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/%E5%B2%9B%E5%B1%BF.tendies",
       "id": "岛屿",
       "title": "岛屿",
       "downloads": 0,
@@ -2444,19 +1990,14 @@
       "device": "iphone",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E5%B2%9B%E5%B1%BF-preview.mov",
       "pinned": false,
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E5%B2%9B%E5%B1%BF.tendies"
     },
     {
       "title": "岛屿陀螺仪版",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/%E5%B2%9B%E5%B1%BF%E9%99%80%E8%9E%BA%E4%BB%AA%E7%89%88.tendies",
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E5%B2%9B%E5%B1%BF%E9%99%80%E8%9E%BA%E4%BB%AA%E7%89%88.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/island-gyro-thumb.jpg",
-      "keyVersion": 2,
       "tags": [
         "风景"
       ],
@@ -2465,7 +2006,6 @@
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E5%B2%9B%E5%B1%BF%E9%99%80%E8%9E%BA%E4%BB%AA%E7%89%88-preview.mov"
     },
     {
-      "enc2": "BIZHIXIA2",
       "tags": [
         "风景"
       ],
@@ -2476,17 +2016,12 @@
       "pinned": false,
       "id": "海屿百合",
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/%E6%B5%B7%E5%B1%BF%E7%99%BE%E5%90%88.tendies",
-      "keyVersion": 2,
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/haiyu-baihe-preview.mp4"
     },
     {
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/gojo-3-static.tendies",
       "downloads": 0,
-      "keyVersion": 2,
       "title": "五条悟 3",
-      "enc2": "BIZHIXIA2",
       "tags": [
         "动漫"
       ],
@@ -2501,32 +2036,26 @@
         "人物"
       ],
       "preview": "",
-      "enc2": "BIZHIXIA2",
       "device": "iphone",
       "title": "祖国人",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/homelander-static.tendies",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/homelander-static-thumb.jpg",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/homelander-static.tendies",
       "downloads": 0,
-      "id": "homelander-static",
-      "keyVersion": 2
+      "id": "homelander-static"
     },
     {
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gojo-1-static.tendies",
-      "enc2": "BIZHIXIA2",
       "title": "五条悟 1",
       "tags": [
         "动漫"
       ],
       "pinned": false,
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/gojo-1-static.tendies",
       "device": "iphone",
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gojo-1-static-thumb.jpg",
       "id": "gojo-1-static",
-      "preview": "",
-      "keyVersion": 2
+      "preview": ""
     },
     {
       "device": "iphone",
@@ -2535,19 +2064,14 @@
         "动漫"
       ],
       "id": "gojo-2",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/gojo-2.tendies",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gojo-2.tendies",
       "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gojo-2-preview.mp4",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "downloads": 0,
       "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gojo-2-thumb.jpg",
       "pinned": false
     },
     {
       "downloads": 0,
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "pinned": false,
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/ALL_of_US.mp4",
       "id": "all_of_us",
@@ -2557,20 +2081,16 @@
       ],
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/ALL_of_US.gif",
       "package": "wallpapers/ALL_of_US.tendies",
-      "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/ALL_of_US.tendies"
+      "device": "iphone"
     },
     {
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Alt-Anime-Aesthetic.gif",
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Alt-Anime-Aesthetic.tendies",
       "id": "alt-anime-aesthetic",
       "downloads": 0,
       "package": "wallpapers/Alt-Anime-Aesthetic.tendies",
-      "enc2": "BIZHIXIA2",
       "title": "动漫美学",
       "pinned": false,
-      "keyVersion": 2,
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Alt-Anime-Aesthetic.mp4",
       "tags": [
         "动漫"
@@ -2581,10 +2101,7 @@
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Ave_Mujica_Stage.mp4",
       "pinned": false,
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Ave_Mujica_Stage.tendies",
       "package": "wallpapers/Ave_Mujica_Stage.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "id": "ave_mujica_stage",
       "tags": [
         "动漫"
@@ -2593,7 +2110,6 @@
       "title": "Ave Mujica 舞台"
     },
     {
-      "enc2": "BIZHIXIA2",
       "id": "batman",
       "tags": [
         "动漫"
@@ -2602,10 +2118,8 @@
       "package": "wallpapers/Batman.tendies",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Batman.gif",
       "downloads": 0,
-      "keyVersion": 2,
       "pinned": false,
       "title": "蝙蝠侠",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Batman.tendies",
       "device": "iphone"
     },
     {
@@ -2615,36 +2129,28 @@
       ],
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Bowser_Jr.mp4",
       "pinned": false,
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Bowser_Jr.gif",
-      "keyVersion": 2,
       "downloads": 0,
       "package": "wallpapers/Bowser_Jr.tendies",
       "id": "bowser_jr",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Bowser_Jr.tendies",
       "device": "iphone"
     },
     {
       "id": "c7363764",
       "pinned": false,
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/C7363764.gif",
       "title": "红色锁屏",
       "tags": [
         "简约"
       ],
       "package": "wallpapers/C7363764.tendies",
-      "keyVersion": 2,
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/C7363764.mp4",
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/C7363764.tendies",
       "downloads": 0
     },
     {
-      "enc2": "BIZHIXIA2",
       "title": "电次",
       "id": "chainsawmantest1",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/ChainsawManTest1.tendies",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/ChainsawManTest1.gif",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/ChainsawManTest1.mp4",
       "pinned": false,
@@ -2653,7 +2159,6 @@
       "tags": [
         "动漫"
       ],
-      "keyVersion": 2,
       "package": "wallpapers/ChainsawManTest1.tendies"
     },
     {
@@ -2661,14 +2166,11 @@
       "title": "Chiikawa（小八和乌萨奇）",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Chiikawa.gif",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Chiikawa.tendies",
       "device": "iphone",
       "tags": [
         "动漫"
       ],
-      "keyVersion": 2,
       "package": "wallpapers/Chiikawa.tendies",
-      "enc2": "BIZHIXIA2",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Chiikawa.mp4",
       "downloads": 0
     },
@@ -2677,25 +2179,19 @@
       "title": "克罗心",
       "id": "crome-hearts-v2",
       "pinned": false,
-      "enc2": "BIZHIXIA2",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Crome-Hearts-v2.mp4",
-      "keyVersion": 2,
       "tags": [
         "其他"
       ],
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Crome-Hearts-v2.tendies",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Crome-Hearts-v2.gif",
       "package": "wallpapers/Crome-Hearts-v2.tendies"
     },
     {
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/DVDcolor.gif",
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/DVDcolor.tendies",
       "pinned": false,
-      "keyVersion": 2,
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/DVDcolor.mp4",
-      "enc2": "BIZHIXIA2",
       "package": "wallpapers/DVDcolor.tendies",
       "tags": [
         "其他"
@@ -2714,18 +2210,13 @@
         "人物"
       ],
       "package": "wallpapers/DeanBluntZushi.tendies",
-      "keyVersion": 2,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/DeanBluntZushi.tendies",
       "downloads": 0,
-      "device": "iphone",
-      "enc2": "BIZHIXIA2"
+      "device": "iphone"
     },
     {
       "id": "emoji",
       "title": "Emoji 表情壁纸",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Emoji.gif",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Emoji.mp4",
       "package": "wallpapers/Emoji.tendies",
       "device": "iphone",
@@ -2733,22 +2224,18 @@
       "tags": [
         "动漫"
       ],
-      "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Emoji.tendies"
+      "downloads": 0
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Floating_Spider_Man_with_gyro.tendies",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Floating_Spider_Man_with_gyro.gif",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Floating_Spider_Man_with_gyro.mp4",
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "id": "floating_spider_man_with_gyro",
       "downloads": 0,
       "tags": [
         "动漫"
       ],
       "pinned": false,
-      "keyVersion": 2,
       "title": "[陀螺仪] 漂浮的蜘蛛侠",
       "package": "wallpapers/Floating_Spider_Man_with_gyro.tendies"
     },
@@ -2761,9 +2248,6 @@
       "pinned": false,
       "id": "github",
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/GitHub.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "downloads": 0,
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/GitHub.gif",
       "title": "GitHub"
@@ -2771,15 +2255,12 @@
     {
       "package": "wallpapers/Green_Porche_911_GT3_RS.tendies",
       "pinned": false,
-      "keyVersion": 2,
       "device": "iphone",
       "id": "green_porche_911_gt3_rs",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Green_Porche_911_GT3_RS.tendies",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Green_Porche_911_GT3_RS.mp4",
       "downloads": 0,
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Green_Porche_911_GT3_RS.gif",
       "title": "绿色保时捷 911 GT3 RS",
-      "enc2": "BIZHIXIA2",
       "tags": [
         "其他"
       ]
@@ -2793,11 +2274,8 @@
       ],
       "pinned": false,
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Grief_Wallpaper__Geometry_Dash_.mp4",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Grief_Wallpaper__Geometry_Dash_.tendies",
-      "enc2": "BIZHIXIA2",
       "title": "几何冲刺",
       "downloads": 0,
-      "keyVersion": 2,
       "device": "iphone"
     },
     {
@@ -2805,19 +2283,15 @@
       "package": "wallpapers/Gumball_and_Darwin_.tendies",
       "device": "iphone",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Gumball_and_Darwin_.mp4",
-      "keyVersion": 2,
       "title": "陶阿甘 陶阿达",
       "tags": [
         "动漫"
       ],
       "downloads": 0,
       "pinned": false,
-      "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Gumball_and_Darwin_.gif",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Gumball_and_Darwin_.tendies",
-      "enc2": "BIZHIXIA2"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Gumball_and_Darwin_.gif"
     },
     {
-      "keyVersion": 2,
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Herm_s_Paris.gif",
       "device": "iphone",
       "package": "wallpapers/Herm_s_Paris.tendies",
@@ -2826,11 +2300,9 @@
       ],
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Herm_s_Paris.mp4",
       "title": "爱马仕高级橙",
-      "enc2": "BIZHIXIA2",
       "pinned": false,
       "downloads": 0,
-      "id": "herm_s_paris",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Herm_s_Paris.tendies"
+      "id": "herm_s_paris"
     },
     {
       "downloads": 0,
@@ -2840,20 +2312,14 @@
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Huawei_Palms.mp4",
       "device": "iphone",
       "id": "huawei_palms",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Huawei_Palms.tendies",
-      "enc2": "BIZHIXIA2",
       "tags": [
         "风景"
       ],
-      "pinned": false,
-      "keyVersion": 2
+      "pinned": false
     },
     {
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/IFruitV3.tendies",
-      "enc2": "BIZHIXIA2",
       "pinned": false,
-      "keyVersion": 2,
       "id": "ifruitv3",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/IFruitV3.mp4",
       "package": "wallpapers/IFruitV3.tendies",
@@ -2869,11 +2335,8 @@
       "downloads": 0,
       "device": "iphone",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/JieYuan_from_Arknights.gif",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/JieYuan_from_Arknights.tendies",
       "package": "wallpapers/JieYuan_from_Arknights.tendies",
-      "keyVersion": 2,
       "id": "jieyuan_from_arknights",
-      "enc2": "BIZHIXIA2",
       "title": "界园志异",
       "tags": [
         "动漫"
@@ -2882,9 +2345,6 @@
     },
     {
       "title": "咪咪 3",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Mimi_3.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "pinned": false,
       "downloads": 0,
       "tags": [
@@ -2902,23 +2362,17 @@
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Monster_Mouth.mp4",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Monster_Mouth.gif",
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Monster_Mouth.tendies",
       "device": "iphone",
       "pinned": false,
       "package": "wallpapers/Monster_Mouth.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "tags": [
         "动漫"
       ]
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Mr_krabs_drowning.tendies",
-      "enc2": "BIZHIXIA2",
       "tags": [
         "动漫"
       ],
-      "keyVersion": 2,
       "pinned": false,
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Mr_krabs_drowning.mp4",
       "device": "iphone",
@@ -2929,7 +2383,6 @@
       "downloads": 0
     },
     {
-      "enc2": "BIZHIXIA2",
       "tags": [
         "游戏"
       ],
@@ -2938,32 +2391,25 @@
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Nintendo_Switch_2_X_Mario_Kart_9__AOD_.mp4",
       "title": "Mario Kart 9 马里奥",
       "device": "iphone",
-      "keyVersion": 2,
       "pinned": false,
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Nintendo_Switch_2_X_Mario_Kart_9__AOD_.tendies",
       "id": "nintendo_switch_2_x_mario_kart_9__aod_"
     },
     {
       "id": "p5themefix",
-      "keyVersion": 2,
       "pinned": false,
       "device": "iphone",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/P5ThemeFix.mp4",
-      "enc2": "BIZHIXIA2",
       "downloads": 0,
       "title": "女神异闻录 5 Menu",
       "package": "wallpapers/P5ThemeFix.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/P5ThemeFix.tendies",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/P5ThemeFix.gif",
       "tags": [
         "游戏"
       ]
     },
     {
-      "keyVersion": 2,
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Profile-picture-with-glasses.mp4",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Profile-picture-with-glasses.tendies",
       "device": "iphone",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Profile-picture-with-glasses.gif",
       "package": "wallpapers/Profile-picture-with-glasses.tendies",
@@ -2973,37 +2419,30 @@
       "id": "profile-picture-with-glasses",
       "downloads": 0,
       "pinned": false,
-      "enc2": "BIZHIXIA2",
       "title": "人像特写"
     },
     {
-      "keyVersion": 2,
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/RecPlay.gif",
       "id": "recplay",
       "device": "iphone",
       "title": "RecPlay",
       "package": "wallpapers/RecPlay.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/RecPlay.tendies",
       "downloads": 0,
       "tags": [
         "其他"
       ],
       "pinned": false,
-      "enc2": "BIZHIXIA2",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/RecPlay.mp4"
     },
     {
-      "enc2": "BIZHIXIA2",
       "tags": [
         "人物"
       ],
       "package": "wallpapers/Sean_O_Pry_WALLPAPER.tendies",
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Sean_O_Pry_WALLPAPER.tendies",
       "id": "sean_o_pry_wallpaper",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Sean_O_Pry_WALLPAPER.mp4",
       "pinned": false,
-      "keyVersion": 2,
       "title": "肖恩",
       "device": "iphone",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Sean_O_Pry_WALLPAPER.gif"
@@ -3012,31 +2451,25 @@
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/SeveranceRunTrinityHades.mp4",
       "id": "severanceruntrinityhades",
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "tags": [
         "人物"
       ],
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/SeveranceRunTrinityHades.gif",
       "downloads": 0,
-      "keyVersion": 2,
       "title": "人生切割术",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/SeveranceRunTrinityHades.tendies",
       "package": "wallpapers/SeveranceRunTrinityHades.tendies"
     },
     {
       "title": "3D 分割人生",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/SeveranceSnowTrinity.gif",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/SeveranceSnowTrinity.mp4",
-      "keyVersion": 2,
       "device": "iphone",
       "tags": [
         "人物"
       ],
       "pinned": false,
-      "enc2": "BIZHIXIA2",
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/SeveranceSnowTrinity.tendies",
       "package": "wallpapers/SeveranceSnowTrinity.tendies",
       "id": "severancesnowtrinity"
     },
@@ -3044,87 +2477,70 @@
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/SideStore.gif",
       "downloads": 0,
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/SideStore.mp4",
       "title": "SideStore 侧载商店",
       "package": "wallpapers/SideStore.tendies",
-      "keyVersion": 2,
       "tags": [
         "其他"
       ],
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/SideStore.tendies",
       "pinned": false,
       "id": "sidestore"
     },
     {
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Snoopy_V2.gif",
       "device": "iphone",
-      "keyVersion": 2,
       "tags": [
         "动漫"
       ],
-      "enc2": "BIZHIXIA2",
       "id": "snoopy_v2",
       "title": "史努比 圣诞节",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Snoopy_V2.mp4",
       "pinned": false,
       "package": "wallpapers/Snoopy_V2.tendies",
-      "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Snoopy_V2.tendies"
+      "downloads": 0
     },
     {
       "id": "some_delicious_hello_kitty",
       "downloads": 0,
       "device": "iphone",
       "package": "wallpapers/Some_delicious_Hello_Kitty.tendies",
-      "keyVersion": 2,
       "pinned": false,
       "title": "凯蒂猫",
       "tags": [
         "动漫"
       ],
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Some_delicious_Hello_Kitty.gif",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Some_delicious_Hello_Kitty.tendies",
-      "enc2": "BIZHIXIA2",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Some_delicious_Hello_Kitty.mp4"
     },
     {
       "title": "蜘蛛侠 Spiderman",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Spiderman.mp4",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Spiderman.tendies",
       "tags": [
         "动漫"
       ],
       "downloads": 0,
       "id": "spiderman",
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Spiderman.gif",
-      "keyVersion": 2,
       "package": "wallpapers/Spiderman.tendies"
     },
     {
       "title": "蜘蛛侠",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Spiderman_pasheng.gif",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Spiderman_pasheng.tendies",
       "id": "spiderman_pasheng",
       "tags": [
         "动漫"
       ],
       "package": "wallpapers/Spiderman_pasheng.tendies",
       "device": "iphone",
-      "keyVersion": 2,
       "downloads": 0,
-      "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Spiderman_pasheng.mp4",
-      "enc2": "BIZHIXIA2"
+      "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Spiderman_pasheng.mp4"
     },
     {
       "id": "spongebob_squarepants_patrick_star_rocker",
       "title": "派大星摇摇乐",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/SpongeBob_SquarePants_Patrick_Star_rocker.mp4",
       "package": "wallpapers/SpongeBob_SquarePants_Patrick_Star_rocker.tendies",
       "device": "iphone",
@@ -3133,8 +2549,7 @@
       ],
       "downloads": 0,
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/SpongeBob_SquarePants_Patrick_Star_rocker.gif",
-      "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/SpongeBob_SquarePants_Patrick_Star_rocker.tendies"
+      "pinned": false
     },
     {
       "title": "黑色星星",
@@ -3143,10 +2558,7 @@
       "id": "star_xuanzhuanxingxing",
       "downloads": 0,
       "package": "wallpapers/Star_xuanzhuanxingxing.tendies",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Star_xuanzhuanxingxing.tendies",
-      "enc2": "BIZHIXIA2",
       "device": "iphone",
-      "keyVersion": 2,
       "tags": [
         "其他"
       ],
@@ -3157,11 +2569,8 @@
         "风景"
       ],
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Sunset%203.mp4",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Sunset%203.tendies",
-      "keyVersion": 2,
       "device": "iphone",
       "package": "wallpapers/Sunset%203.tendies",
-      "enc2": "BIZHIXIA2",
       "downloads": 0,
       "pinned": false,
       "id": "sunset-3",
@@ -3169,9 +2578,7 @@
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Sunset%203.gif"
     },
     {
-      "enc2": "BIZHIXIA2",
       "id": "swelvy",
-      "keyVersion": 2,
       "tags": [
         "动漫"
       ],
@@ -3181,13 +2588,10 @@
       "downloads": 0,
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Swelvy.mp4",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/Swelvy.gif",
-      "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/Swelvy.tendies"
+      "pinned": false
     },
     {
-      "enc2": "BIZHIXIA2",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/The_Metamorphosis.mp4",
-      "keyVersion": 2,
       "id": "the_metamorphosis",
       "tags": [
         "其他"
@@ -3197,14 +2601,11 @@
       "title": "变形记",
       "downloads": 0,
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/The_Metamorphosis.tendies",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/The_Metamorphosis.gif"
     },
     {
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/WifiSkeleton.mp4",
       "id": "wifiskeleton",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "title": "WiFi 骷髅",
       "tags": [
         "其他"
@@ -3212,7 +2613,6 @@
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/WifiSkeleton.gif",
       "device": "iphone",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/WifiSkeleton.tendies",
       "package": "wallpapers/WifiSkeleton.tendies",
       "downloads": 0
     },
@@ -3224,17 +2624,12 @@
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/YE_Donda_Era.mp4",
       "package": "wallpapers/YE_Donda_Era.tendies",
       "downloads": 0,
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/YE_Donda_Era.tendies",
       "tags": [
         "人物"
       ],
       "title": "悬浮人"
     },
     {
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/YoruNewCompressed.mp4",
       "pinned": false,
       "package": "wallpapers/YoruNewCompressed.tendies",
@@ -3244,7 +2639,6 @@
         "动漫"
       ],
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/YoruNewCompressed.gif",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/YoruNewCompressed.tendies",
       "title": "夜",
       "id": "yorunewcompressed"
     },
@@ -3253,15 +2647,12 @@
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/apple_in_camera.mp4",
       "package": "wallpapers/apple_in_camera.tendies",
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/apple_in_camera.tendies",
-      "keyVersion": 2,
       "title": "镜头中的 Apple",
       "pinned": false,
       "tags": [
         "其他"
       ],
       "downloads": 0,
-      "enc2": "BIZHIXIA2",
       "id": "apple_in_camera"
     },
     {
@@ -3270,15 +2661,12 @@
       ],
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/b_komachi.gif",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/b_komachi.mp4",
-      "keyVersion": 2,
       "device": "iphone",
       "id": "b_komachi",
       "package": "wallpapers/b_komachi.tendies",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/b_komachi.tendies",
       "title": "B小町",
-      "downloads": 0,
-      "enc2": "BIZHIXIA2"
+      "downloads": 0
     },
     {
       "tags": [
@@ -3291,10 +2679,7 @@
       "title": "Discord 社区",
       "downloads": 0,
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/discord.tendies",
-      "enc2": "BIZHIXIA2",
-      "id": "discord",
-      "keyVersion": 2
+      "id": "discord"
     },
     {
       "tags": [
@@ -3305,17 +2690,12 @@
       "downloads": 0,
       "device": "iphone",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/dpwxm.gif",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/dpwxm.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "id": "dpwxm",
       "package": "wallpapers/dpwxm.tendies",
       "pinned": false
     },
     {
       "title": "风车",
-      "keyVersion": 2,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/fengche_yun_hua.tendies",
       "id": "fengche_yun_hua",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/fengche_yun_hua.gif",
       "pinned": false,
@@ -3324,17 +2704,13 @@
       "tags": [
         "风景"
       ],
-      "enc2": "BIZHIXIA2",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/fengche_yun_hua.mp4",
       "device": "iphone"
     },
     {
       "package": "wallpapers/google.tendies",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/google.mp4",
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/google.tendies",
       "id": "google",
       "title": "Google 谷歌",
       "tags": [
@@ -3345,13 +2721,10 @@
       "device": "iphone"
     },
     {
-      "keyVersion": 2,
       "pinned": false,
       "title": "iPhone 7",
       "downloads": 0,
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/iphone7dark.tendies",
-      "enc2": "BIZHIXIA2",
       "tags": [
         "其他"
       ],
@@ -3361,13 +2734,10 @@
       "package": "wallpapers/iphone7dark.tendies"
     },
     {
-      "keyVersion": 2,
       "title": "哈比卜 努尔马戈梅多夫",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/khabib-build-meizu-v2.gif",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/khabib-build-meizu-v2.tendies",
       "pinned": false,
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "tags": [
         "人物"
       ],
@@ -3384,23 +2754,17 @@
       "pinned": false,
       "downloads": 0,
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/mewtwov4.tendies",
-      "keyVersion": 2,
       "tags": [
         "动漫"
       ],
-      "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/mewtwov4.gif",
-      "enc2": "BIZHIXIA2"
+      "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/mewtwov4.gif"
     },
     {
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/real_madrid_club_cristiano_ronaldo_hermes.mp4",
       "package": "wallpapers/real_madrid_club_cristiano_ronaldo_hermes.tendies",
       "pinned": false,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/real_madrid_club_cristiano_ronaldo_hermes.tendies",
-      "enc2": "BIZHIXIA2",
       "device": "iphone",
       "downloads": 0,
-      "keyVersion": 2,
       "id": "real_madrid_club_cristiano_ronaldo_hermes",
       "tags": [
         "人物"
@@ -3410,15 +2774,12 @@
     },
     {
       "id": "red_multidimensional_timeline",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2,
       "title": "红色多元时间线",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/red_multidimensional_timeline.gif",
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/red_multidimensional_timeline.mp4",
       "pinned": false,
       "downloads": 0,
       "device": "iphone",
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/red_multidimensional_timeline.tendies",
       "package": "wallpapers/red_multidimensional_timeline.tendies",
       "tags": [
         "其他"
@@ -3430,18 +2791,14 @@
       "pinned": false,
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/wiiFIX.mp4",
       "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/wiiFIX.tendies",
       "tags": [
         "游戏"
       ],
       "package": "wallpapers/wiiFIX.tendies",
       "id": "wiifix",
-      "device": "iphone",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2
+      "device": "iphone"
     },
     {
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/minecraft_doro.tendies",
       "title": "开箱 doro",
       "downloads": 0,
       "pinned": false,
@@ -3452,26 +2809,21 @@
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/minecraft_doro.mp4",
       "id": "我的世界_开箱doro",
       "package": "wallpapers/minecraft_doro.tendies",
-      "device": "iphone",
-      "enc2": "BIZHIXIA2",
-      "keyVersion": 2
+      "device": "iphone"
     },
     {
       "tags": [
         "人物"
       ],
       "preview": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/eason_chan.mp4",
-      "keyVersion": 2,
       "package": "wallpapers/eason_chan.tendies",
       "id": "陈奕迅",
       "pinned": false,
       "title": "陈奕迅",
       "device": "iphone",
-      "enc2": "BIZHIXIA2",
       "thumbnail": "https://cdn.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/eason_chan.gif",
-      "downloads": 0,
-      "package2": "https://hk.zytendies.cc.cd/wallpapers2/eason_chan.tendies"
+      "downloads": 0
     }
   ],
-  "updatedAt": 1798584433
+  "updatedAt": 1798584434
 }
