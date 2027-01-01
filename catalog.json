@@ -2,6 +2,48 @@
   "minAppVersion": 3.014,
   "items": [
     {
+      "id": "stephen-chow",
+      "title": "星爷",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/stephen-chow.tendies",
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/stephen-chow-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/stephen-chow-preview.mp4",
+      "tags": [
+        "人物"
+      ],
+      "device": "iphone",
+      "pinned": false,
+      "downloads": 0,
+      "createdAt": 1798775426
+    },
+    {
+      "id": "desert-bride",
+      "title": "沙漠白纱新娘",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/desert-bride.tendies",
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/desert-bride-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/desert-bride-preview.mp4",
+      "tags": [
+        "人物"
+      ],
+      "device": "iphone",
+      "pinned": false,
+      "downloads": 0,
+      "createdAt": 1798775426
+    },
+    {
+      "id": "gdragon",
+      "title": "权志龙",
+      "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gdragon.tendies",
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gdragon-thumb.jpg",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/gdragon-preview.mp4",
+      "tags": [
+        "人物"
+      ],
+      "device": "iphone",
+      "pinned": false,
+      "downloads": 0,
+      "createdAt": 1798775426
+    },
+    {
       "id": "wp-my9aqels",
       "title": "符文女孩",
       "package": "https://raw.githubusercontent.com/zylovehh/win97-catalog/main/wallpapers/wp-my9aqels.tendies",
@@ -550,7 +592,7 @@
       "title": "枯柳花开",
       "device": "iphone",
       "pinned": false,
-      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/枯柳花开-9138-thumb-1798553276.jpg",
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/%E6%9E%AF%E6%9F%B3%E8%8A%B1%E5%BC%80-9138-thumb-1798775426.jpg",
       "downloads": 0,
       "uuid": "A726FA60-E844-4171-B6FC-6CE5F5915F70",
       "tags": [
@@ -1819,9 +1861,9 @@
       "downloads": 0,
       "device": "iphone",
       "title": "蜡笔小新 3",
-      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/shinchan-3-preview-1798553427.mp4",
+      "preview": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/shinchan-3-preview-1798775426.mp4",
       "package": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/shinchan-3.tendies",
-      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/shinchan-3-thumb-1798553442.jpg"
+      "thumbnail": "https://fastly.jsdelivr.net/gh/zylovehh/win97-catalog@main/wallpapers/shinchan-3-thumb-1798775426.jpg"
     },
     {
       "downloads": 0,
@@ -2825,5 +2867,5 @@
       "downloads": 0
     }
   ],
-  "updatedAt": 1798584434
+  "updatedAt": 1798775426
 }
