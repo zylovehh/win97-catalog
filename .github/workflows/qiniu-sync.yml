@@ -1,21 +1,21 @@
 # 七牛自动同步 workflow（给 win97-catalog 仓库用）
 # 文件位置：.github/workflows/qiniu-sync.yml
-# 需要的仓库 Secrets（3 个，值由浏览器从七牛控制台取后直接加进 Secrets，不写在这里）：
+# 需要的仓库 Secrets（2 个，值不写在这里）：
 #   QINIU_AK     七牛 AccessKey
 #   QINIU_SK     七牛 SecretKey
-#   QINIU_BUCKET 存储空间名
+# 桶名写死 win97-catalog-as0（新加坡新桶，2027-01-02 迁入；
+# 旧桶和旧测试域名到期，QINIU_BUCKET Secret 还指旧桶、别的流程还在用，
+# 所以这里不读它）。对外域名 http://qn.zytendies.cc.cd（HTTP，HTTPS 收费不开；
+# 防盗链白名单 *.zytendies.cc.cd 且允许空 Referer，每天封顶 9GB）。
 #
-# 做法说明（2026-12-05 实查）：
+# 做法说明：
 # - 桶是扁平的：catalog.json、*.tendies、*-thumb.jpg、*-preview.mp4 全在根目录，
-#   没有 wallpapers/ 前缀（实测 http://tpgz89ph6.hd-bkt.clouddn.com/four-seasons.tendies 是 200，
-#   /wallpapers/four-seasons.tendies 是 404）。所以 qupload 用 ignore_dir=true，
+#   没有 wallpapers/ 前缀。所以 qupload 用 ignore_dir=true，
 #   把 wallpapers/ 里的文件按裸文件名同步到桶根目录。
 # - 坑：仓库 wallpapers/ 里还有一份 Camlo 格式的 catalog.json，
 #   绝不能同步到桶根目录（会盖掉主目录表），用 skip_fixed_strings 把它跳过。
 # - qupload 只传新增或内容变了的文件（check_exists + check_hash），
 #   所以第一次跑是全量追平（只传桶里没有或不一样的），以后每次推只传改动的部分。
-# - 桶里目录表当前还是 minAppVersion 2.907（2026-12-05 23:17 实测），GitHub 上已是 2.917，
-#   第一次跑完要核对桶里变成 2.917。
 # - 不删桶里文件：目录基本只加不减，删包要手动在控制台删。
 name: 同步到七牛
 
@@ -25,6 +25,7 @@ on:
     paths:
       - 'catalog.json'
       - 'wallpapers/**'
+      - '.github/workflows/qiniu-sync.yml'
   workflow_dispatch:
 
 # 并发排队：同一时间只跑一次同步。入目录连推多个提交时，
@@ -55,13 +56,11 @@ jobs:
         run: ./qshell account "$QINIU_AK" "$QINIU_SK" qiniu-sync
 
       - name: 同步壁纸文件到七牛
-        env:
-          QINIU_BUCKET: ${{ secrets.QINIU_BUCKET }}
         run: |
           cat > qupload.json <<EOF
           {
             "src_dir": "$GITHUB_WORKSPACE/wallpapers",
-            "bucket": "$QINIU_BUCKET",
+            "bucket": "win97-catalog-as0",
             "ignore_dir": true,
             "overwrite": true,
             "check_exists": true,
@@ -74,17 +73,15 @@ jobs:
           ./qshell qupload -c 10 qupload.json
 
       - name: 同步目录表到七牛
-        env:
-          QINIU_BUCKET: ${{ secrets.QINIU_BUCKET }}
-        run: ./qshell fput --overwrite "$QINIU_BUCKET" catalog.json catalog.json
+        run: ./qshell fput --overwrite "win97-catalog-as0" catalog.json catalog.json
 
       - name: 刷新七牛 CDN 缓存
-        run: echo "http://tpgz89ph6.hd-bkt.clouddn.com/catalog.json" | ./qshell cdnrefresh
+        run: echo "http://qn.zytendies.cc.cd/catalog.json" | ./qshell cdnrefresh
 
       - name: 核对桶里目录表版本
         run: |
           sleep 15
-          curl -s "http://tpgz89ph6.hd-bkt.clouddn.com/catalog.json" -o /tmp/qiniu-catalog.json
+          curl -s "http://qn.zytendies.cc.cd/catalog.json" -o /tmp/qiniu-catalog.json
           python3 - <<'PY'
           import json, sys
           exp = json.load(open('catalog.json'))
